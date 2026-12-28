@@ -1,0 +1,4187 @@
+[
+  {
+    "id": "990001:Aldrich-House",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Aldrich-House",
+    "title": "Aldrich House",
+    "category": "location",
+    "summary": "Fortified waterside villa where the Governor lived.",
+    "tags": [
+      "location",
+      "ranzol"
+    ],
+    "aliases": [
+      "Moritc House"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [],
+    "playerLinks": [],
+    "backlinks": [
+      "Ranzol",
+      "Session-1-The-Governor-Is-Clearly-Dirty",
+      "Session-2-Removing-the-Governor",
+      "Vezir-Premek-Pradish"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Aldrich House *Once called Moritc House* The Governor let slip the villa's older name. It was built as a refuge, with few ways in, at least six guards, and boat access at the back. When the House raided it the guards did not resist, but the art, the sculptures and the ledgers were gone."
+  },
+  {
+    "id": "990001:Arconom-I",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Arconom-I",
+    "title": "Arconom I",
+    "category": "location",
+    "summary": "Harsh outer moon with two underground cities and its own way of doing things.",
+    "tags": [
+      "location",
+      "moon"
+    ],
+    "aliases": [
+      "Arcoza",
+      "Dasidro"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Lady Sindol Dreva-Pakata",
+      "Ser Jozef Sulezc",
+      "Vanja Zidari",
+      "Miara Pradish"
+    ],
+    "playerLinks": [
+      "Lady Sindol Dreva-Pakata",
+      "Ser Jozef Sulezc",
+      "Vanja Zidari",
+      "Miara Pradish"
+    ],
+    "backlinks": [
+      "Campaign",
+      "Ildlja-Sadiomar",
+      "Lady-Sindol-Dreva-Pakata",
+      "Miara-Pradish",
+      "Ser-Jozef-Sulezc",
+      "Session-22-Space",
+      "Timeline",
+      "Vanja-Zidari",
+      "Vezir-Premek-Pradish"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Arconom I Terraforming went badly here. The moon is cold, stormy and tidally locked, and only the light side can be lived on. [[Lady Sindol Dreva-Pakata|Sindol]], [[Ser Jozef Sulezc|Jozef]] and [[Vanja Zidari]] made the first official visit. ## Cities - **Arcoza**, about 75,000 people on a strict "
+  },
+  {
+    "id": "990001:Arconom-II",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Arconom-II",
+    "title": "Arconom II",
+    "category": "location",
+    "summary": "Forested, tidally locked moon ruled by House Dreva.",
+    "tags": [
+      "location",
+      "moon"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Ranzol",
+      "The Verge",
+      "Spiderbears",
+      "Ranzol",
+      "House Pakata",
+      "Arcos City",
+      "Preska Jaro",
+      "Batu",
+      "Dolkin Sea",
+      "Edoab Jak",
+      "Gradna Sjegovbli"
+    ],
+    "playerLinks": [
+      "Ranzol",
+      "The Verge",
+      "Spiderbears",
+      "Ranzol",
+      "House Pakata",
+      "Arcos City",
+      "Preska Jaro",
+      "Batu",
+      "Dolkin Sea",
+      "Edoab Jak",
+      "Gradna Sjegovbli"
+    ],
+    "backlinks": [
+      "Campaign",
+      "House-Bojalari",
+      "House-Dreva",
+      "The-Confederacy"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Arconom II One side of Arconom II always faces the light and the other never does. [[Ranzol]] and most of the towns lie on the light side, and [[The Verge]] is the band between. Its living comes from art, tourism, timber and [[Spiderbears]]. Old peasant stories tell of a dragon in a volcano, a fie"
+  },
+  {
+    "id": "990001:Arcos-City",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Arcos-City",
+    "title": "Arcos City",
+    "category": "location",
+    "summary": "The moon's main city and only spaceport.",
+    "tags": [
+      "location",
+      "city"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Dreva",
+      "Sacha Destro"
+    ],
+    "playerLinks": [
+      "House Dreva",
+      "Sacha Destro"
+    ],
+    "backlinks": [
+      "Arconom-II",
+      "Bregasna-Vata",
+      "Campaign",
+      "Findoli-Kendrick",
+      "House-Pakata",
+      "Marshal-Tadeas-Bakalar",
+      "Open-Threads",
+      "Sacha-Destro",
+      "Session-19-We-Will-Do-It-Ourselves",
+      "Session-8-Well-That-Escalated-Quickly",
+      "Tindaris-Mellia"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Arcos City [[House Dreva]] built a spaceport here two years ago and sent all space traffic through it, which ended much of the smuggling and the old hauliers' living with it. [[Sacha Destro]] hid here in a fine house in the slums."
+  },
+  {
+    "id": "990001:Baron-Kylen-II",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Baron-Kylen-II",
+    "title": "Baron Kylen II",
+    "category": "npc",
+    "summary": "Ruler of House Dreva, who took the title when Baron Kylen I died.",
+    "tags": [
+      "npc",
+      "house-dreva"
+    ],
+    "aliases": [
+      "Kylen II"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Dreva",
+      "House Kendrick",
+      "Vasko Fedogan"
+    ],
+    "playerLinks": [
+      "House Dreva",
+      "House Kendrick",
+      "Vasko Fedogan"
+    ],
+    "backlinks": [
+      "House-Dreva",
+      "Ramillies",
+      "Session-2-Removing-the-Governor"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Baron Kylen II *Baron of [[House Dreva]]* Kylen II became Baron when Kylen I died in transit during a rescue from [[House Kendrick]]'s asteroid. The council's view, after his choice of [[Vasko Fedogan|troops]] for Ranzol, is that he is not malicious but is somewhat impulsive."
+  },
+  {
+    "id": "990001:Batu",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Batu",
+    "title": "Batu",
+    "category": "location",
+    "summary": "Fishing village across the sea, full of old stories and quiet grudges.",
+    "tags": [
+      "location",
+      "village"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Dolkin Sea",
+      "Ranzol",
+      "The Verge",
+      "Velka Bo Gmor"
+    ],
+    "playerLinks": [
+      "Dolkin Sea",
+      "Ranzol",
+      "The Verge",
+      "Velka Bo Gmor"
+    ],
+    "backlinks": [
+      "Arconom-II",
+      "Campaign",
+      "Dolkin-Sea",
+      "Lady-Sindol-Dreva-Pakata",
+      "Ranzol",
+      "Session-4-Invasive-Plants"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Batu Batu is known for shellfish and sits across the [[Dolkin Sea]] from [[Ranzol]]. - The Smouldering Flame, a small group of men still angry about slow repairs after the volcano, drink here. - The Yatu, an elder, keeps the village's history. - Kuvi, a day and a half's walk into [[The Verge]], kn"
+  },
+  {
+    "id": "990001:Boljek-Family",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Boljek-Family",
+    "title": "Boljek Family",
+    "category": "organization",
+    "summary": "Terrace farmers who turned to smuggling, then came home to farm.",
+    "tags": [
+      "organization",
+      "family",
+      "ranzol"
+    ],
+    "aliases": [
+      "Bullyek Family",
+      "Bolyek Family"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Ranzol",
+      "Zaldja Borag",
+      "Ser Jozef Sulezc",
+      "The Confederacy"
+    ],
+    "playerLinks": [
+      "Ranzol",
+      "Zaldja Borag",
+      "Ser Jozef Sulezc",
+      "The Confederacy"
+    ],
+    "backlinks": [
+      "Campaign",
+      "Ranzol",
+      "Session-19-We-Will-Do-It-Ourselves",
+      "The-Confederacy",
+      "The-Roveri",
+      "Zaldja-Borag"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Boljek Family The Boljeks once ran all the terrace farms above [[Ranzol]] and still have a house there. [[Zaldja Borag|Zaldja]] and [[Ser Jozef Sulezc|Jozef]] brought them back. They signed with [[The Confederacy]], and the terraces were working again by Session 21."
+  },
+  {
+    "id": "990001:Bregasna-Vata",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Bregasna-Vata",
+    "title": "Bregasna Vata",
+    "category": "religion",
+    "summary": "Militant cult whose name means raging fire, sworn enemy of the dark one.",
+    "tags": [
+      "religion",
+      "cult",
+      "antagonist"
+    ],
+    "aliases": [
+      "Brigesna Vata"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Vezir Liam Dubravko",
+      "Arcos City",
+      "Tindaris Mellia",
+      "Lady Sindol Dreva-Pakata"
+    ],
+    "playerLinks": [
+      "Vezir Liam Dubravko",
+      "Arcos City",
+      "Tindaris Mellia",
+      "Lady Sindol Dreva-Pakata"
+    ],
+    "backlinks": [
+      "Campaign",
+      "Open-Threads",
+      "Session-4-Invasive-Plants",
+      "The-Untitled-Book",
+      "Tindaris-Mellia"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Bregasna Vata *\"The raging fire\"* An old group, older than House Dreva, that treats the dark side of the moon as its enemy. [[Vezir Liam Dubravko|Dubravko]] found only two revolts that came close to working: under Podrik at the start of Drevan history, and recently under Fedrik. He suspected outsi"
+  },
+  {
+    "id": "990001:Campaign",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Campaign",
+    "title": "Campaign",
+    "category": "lore",
+    "summary": "Main hub for House Pakata, a Dune: Adventures in the Imperium campaign.",
+    "tags": [
+      "lore",
+      "hub"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Dreva",
+      "House Destro",
+      "Ranzol",
+      "Arconom II",
+      "Governor Moritz",
+      "House Pakata",
+      "Timeline",
+      "Session 1 - The Governor Is Clearly Dirty",
+      "Sacha Destro",
+      "Tsu'chaki",
+      "Vezir Premek Pradish",
+      "Lady Sindol Dreva-Pakata",
+      "Marshal Tadeas Bakalar",
+      "Vitezrok Sochi Petrakova",
+      "Sujat Alexei Volkov",
+      "Zaldja Borag",
+      "Ser Jozef Sulezc",
+      "House Dreva",
+      "The Confederacy",
+      "House Cassander",
+      "House Kendrick",
+      "House Edabam",
+      "House Bojalari",
+      "Velka Bo Gmor",
+      "Bregasna Vata",
+      "Octiti Trulez",
+      "The Movement",
+      "Zadek Family",
+      "Boljek Family",
+      "The Roveri",
+      "Ranzol",
+      "The Verge",
+      "Batu",
+      "Preska Jaro",
+      "Arcos City",
+      "Gradna Sjegovbli",
+      "Arconom I",
+      "Sbalat",
+      "Klicker",
+      "Open Threads"
+    ],
+    "playerLinks": [
+      "House Dreva",
+      "House Destro",
+      "Ranzol",
+      "Arconom II",
+      "Governor Moritz",
+      "House Pakata",
+      "Timeline",
+      "Session 1 - The Governor Is Clearly Dirty",
+      "Sacha Destro",
+      "Tsu'chaki",
+      "Vezir Premek Pradish",
+      "Lady Sindol Dreva-Pakata",
+      "Marshal Tadeas Bakalar",
+      "Vitezrok Sochi Petrakova",
+      "Sujat Alexei Volkov",
+      "Zaldja Borag",
+      "Ser Jozef Sulezc",
+      "House Dreva",
+      "The Confederacy",
+      "House Cassander",
+      "House Kendrick",
+      "House Edabam",
+      "House Bojalari",
+      "Velka Bo Gmor",
+      "Bregasna Vata",
+      "Octiti Trulez",
+      "The Movement",
+      "Zadek Family",
+      "Boljek Family",
+      "The Roveri",
+      "Ranzol",
+      "The Verge",
+      "Batu",
+      "Preska Jaro",
+      "Arcos City",
+      "Gradna Sjegovbli",
+      "Arconom I",
+      "Sbalat",
+      "Klicker"
+    ],
+    "backlinks": [],
+    "keyLinks": [],
+    "excerpt": "# House Pakata A new Minor House takes over a forest town on a tidally locked moon, and finds out what the last administrator was hiding. House Pakata was formed as a hand of [[House Dreva]] from the remnants of [[House Destro]] and seated at [[Ranzol]], a fishing and tourism town on [[Arconom II]]."
+  },
+  {
+    "id": "990001:Church-of-New-Growth",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Church-of-New-Growth",
+    "title": "Church of New Growth",
+    "category": "religion",
+    "summary": "Respectable new church built on what Velka Bo Gmor believed.",
+    "tags": [
+      "religion",
+      "church"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Velka Bo Gmor",
+      "Lady Elise Spinette",
+      "Ser Jozef Sulezc"
+    ],
+    "playerLinks": [
+      "Velka Bo Gmor",
+      "Lady Elise Spinette",
+      "Ser Jozef Sulezc"
+    ],
+    "backlinks": [
+      "Lady-Elise-Spinette",
+      "Timeline",
+      "Velka-Bo-Gmor"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Church of New Growth The church gives an acceptable public face to the beliefs of [[Velka Bo Gmor]]. Its Reverend Mother is [[Lady Elise Spinette]]. The council sat in on a service: a priest, some life lessons and a social communion. The room reacted sharply when [[Ser Jozef Sulezc|Jozef]] mention"
+  },
+  {
+    "id": "990001:Deral-Gedikja",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Deral-Gedikja",
+    "title": "Deral Gedikja",
+    "category": "npc",
+    "summary": "House ecologist who worked out where the invasive plants came from.",
+    "tags": [
+      "npc",
+      "house-pakata"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Invasive Species",
+      "Regald Farm",
+      "House Cassander"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Invasive Species",
+      "Regald Farm",
+      "House Cassander"
+    ],
+    "backlinks": [
+      "Invasive-Species",
+      "Session-4-Invasive-Plants"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Deral Gedikja *Skolist and ecologist of [[House Pakata]]. Skolist is a title like Doctor.* Deral's research identified nine [[Invasive Species]] at the [[Regald Farm]], traced them to [[House Cassander]]'s patrons, and showed that their DNA had been changed on purpose."
+  },
+  {
+    "id": "990001:Desil-Edabam",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Desil-Edabam",
+    "title": "Desil Edabam",
+    "category": "npc",
+    "summary": "Head of House Edabam who murdered his brother and died in a cell.",
+    "tags": [
+      "npc",
+      "house-edabam",
+      "antagonist"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Edabam",
+      "Lady Sindol Dreva-Pakata",
+      "Lady Elise Spinette"
+    ],
+    "playerLinks": [
+      "House Edabam",
+      "Lady Sindol Dreva-Pakata",
+      "Lady Elise Spinette"
+    ],
+    "backlinks": [
+      "House-Dreva",
+      "House-Edabam",
+      "Mira-Sveta",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Desil Edabam *Of [[House Edabam]]* [[Lady Sindol Dreva-Pakata|Sindol]]'s spies confirmed that Desil had killed his own brother. After a failed coup he was held for execution, and was found dead in his cell a few days after [[Lady Elise Spinette]] left."
+  },
+  {
+    "id": "990001:Dolkin-Sea",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Dolkin-Sea",
+    "title": "Dolkin Sea",
+    "category": "location",
+    "summary": "Sea between Ranzol and Batu, and a smuggler's road.",
+    "tags": [
+      "location",
+      "sea"
+    ],
+    "aliases": [
+      "Dolkim Sea"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Ranzol",
+      "Batu",
+      "Invasive Species"
+    ],
+    "playerLinks": [
+      "Ranzol",
+      "Batu",
+      "Invasive Species"
+    ],
+    "backlinks": [
+      "Arconom-II",
+      "Batu",
+      "Ranzol"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Dolkin Sea [[Ranzol]] sits on one shore and [[Batu]] on the other. Smugglers carried goods from the forest to boats, then brought them into Ranzol a pack at a time. The Covek Drvetu, the vessel tied to the [[Invasive Species]], sailed from Batu."
+  },
+  {
+    "id": "990001:Edoab-Jak",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Edoab-Jak",
+    "title": "Edoab Jak",
+    "category": "location",
+    "summary": "Settlement that supplied the smugglers' warehouse.",
+    "tags": [
+      "location",
+      "dark-side"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "The Verge Warehouse",
+      "House Cassander",
+      "House Dreva"
+    ],
+    "playerLinks": [
+      "The Verge Warehouse",
+      "House Cassander",
+      "House Dreva"
+    ],
+    "backlinks": [
+      "Arconom-II",
+      "House-Pakata",
+      "The-Verge-Warehouse"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Edoab Jak Goods for [[The Verge Warehouse]] came from here, and the council wondered whether it was a [[House Cassander]] base. [[House Dreva]] was building a bomb shelter outside it that it did not want found. The land transit system now stops here."
+  },
+  {
+    "id": "990001:Findoli-Kendrick",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Findoli-Kendrick",
+    "title": "Findoli Kendrick",
+    "category": "npc",
+    "summary": "Suk doctor in Ranzol, accused of killing patients in his care.",
+    "tags": [
+      "npc",
+      "house-kendrick",
+      "antagonist"
+    ],
+    "aliases": [
+      "Phendali Kendrick",
+      "The Suk Doctor"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Kendrick",
+      "Lady Elise Spinette",
+      "Tindaris Mellia",
+      "Arcos City"
+    ],
+    "playerLinks": [
+      "House Kendrick",
+      "Lady Elise Spinette",
+      "Tindaris Mellia",
+      "Arcos City"
+    ],
+    "backlinks": [
+      "House-Kendrick",
+      "Ostaline-Destro",
+      "Session-13-The-Vezirs-Confession"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Findoli Kendrick *Suk doctor, son of Carlos Kendrick* [[House Kendrick]] offered him to both Dreva and Pakata, and he was soon present for a confidential council meeting. He later asked for the institute to study local medicine. [[Lady Elise Spinette]] warned the council that he had murdered two p"
+  },
+  {
+    "id": "990001:Gaius-III",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Gaius-III",
+    "title": "Gaius III",
+    "category": "npc",
+    "summary": "Dreva cousin with Cassander ties, living quietly near the Verge.",
+    "tags": [
+      "npc",
+      "house-dreva",
+      "ally"
+    ],
+    "aliases": [
+      "Gangar Zen",
+      "Gaius"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Dreva",
+      "House Cassander",
+      "Velka Bo Gmor",
+      "Gemmek Edabam"
+    ],
+    "playerLinks": [
+      "House Dreva",
+      "House Cassander",
+      "Velka Bo Gmor",
+      "Gemmek Edabam"
+    ],
+    "backlinks": [
+      "Gemmek-Edabam",
+      "House-Dreva",
+      "Session-3-They-Took-Our-Loot",
+      "The-Movement",
+      "The-Verge"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Gaius III *Of [[House Dreva]], also known as Gangar Zen* The council met a small, burly man at the Brightest Star inn with a Drevan symbol tucked under his collar. He is a cousin from the branch that married into [[House Cassander]], and wants to clear his name. ## In the Campaign - Described the "
+  },
+  {
+    "id": "990001:Gemmek-Edabam",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Gemmek-Edabam",
+    "title": "Gemmek Edabam",
+    "category": "npc",
+    "summary": "Cloning scientist formerly known as Binah, and a ghola.",
+    "tags": [
+      "npc",
+      "house-edabam"
+    ],
+    "aliases": [
+      "Binah",
+      "Djemek",
+      "Gemmak"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Great Woods Festival",
+      "House Kendrick",
+      "House Cassander",
+      "Lady Phylinia Edabam",
+      "Gaius III",
+      "Miara Pradish"
+    ],
+    "playerLinks": [
+      "Great Woods Festival",
+      "House Kendrick",
+      "House Cassander",
+      "Lady Phylinia Edabam",
+      "Gaius III",
+      "Miara Pradish"
+    ],
+    "backlinks": [
+      "Gaius-III",
+      "House-Edabam",
+      "Invasive-Species",
+      "Lady-Phylinia-Edabam",
+      "Lord-Brezard",
+      "Session-10-The-Festival",
+      "Session-25-The-Warehouse"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Gemmek Edabam *Researcher from the dark side of the moon* As Binah, he found cloning technology in abandoned ruins. He spent the [[Great Woods Festival]] drunk and heckling the costumes, then came to the science seminar hoping to reach [[House Kendrick]]. He revealed that people had been made to d"
+  },
+  {
+    "id": "990001:Governor-Moritz",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Governor-Moritz",
+    "title": "Governor Moritz",
+    "category": "npc",
+    "summary": "The administrator who skimmed House Dreva's money and ran contraband through Ranzol.",
+    "tags": [
+      "npc",
+      "antagonist"
+    ],
+    "aliases": [
+      "The Governor",
+      "Moritzh"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Ranzol",
+      "House Dreva",
+      "House Cassander",
+      "Tindaris Mellia",
+      "Sbalat"
+    ],
+    "playerLinks": [
+      "Ranzol",
+      "House Dreva",
+      "House Cassander",
+      "Tindaris Mellia",
+      "Sbalat"
+    ],
+    "backlinks": [
+      "Campaign",
+      "House-Cassander",
+      "House-Kendrick",
+      "Roget",
+      "Sbalat",
+      "Session-1-The-Governor-Is-Clearly-Dirty",
+      "Tindaris-Mellia",
+      "Vezir-Liam-Dubravko"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Governor Moritz *Former Governor of [[Ranzol]], now a prisoner of [[House Dreva]]* He took 20 percent off the top, invented nobles to charge to Dreva, and bought illegal goods that mostly came from [[House Cassander]]. The House arrested him as he met a shuttle carrying weapons. ## What Came Out L"
+  },
+  {
+    "id": "990001:Gradna-Sjegovbli",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Gradna-Sjegovbli",
+    "title": "Gradna Sjegovbli",
+    "category": "location",
+    "summary": "Mining town on the dark side and a base for the cult.",
+    "tags": [
+      "location",
+      "dark-side"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Istina Cuvi"
+    ],
+    "playerLinks": [
+      "Istina Cuvi"
+    ],
+    "backlinks": [
+      "Arconom-II",
+      "Campaign",
+      "House-Pakata",
+      "Istina-Cuvi",
+      "Session-13-The-Vezirs-Confession"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Gradna Sjegovbli A town on the north side of the sea, on the dark side of the moon. [[Istina Cuvi]] reported to superiors here, near a mine. House Pakata's land transit system now reaches it."
+  },
+  {
+    "id": "990001:Great-Woods-Festival",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Great-Woods-Festival",
+    "title": "Great Woods Festival",
+    "category": "event",
+    "summary": "Ranzol's great local gathering of carving, music and food.",
+    "tags": [
+      "event",
+      "festival",
+      "ranzol"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 10 - The Festival"
+    ],
+    "playerLinks": [
+      "Session 10 - The Festival"
+    ],
+    "backlinks": [
+      "Gemmek-Edabam",
+      "Ramillies",
+      "Ranzol",
+      "Session-10-The-Festival",
+      "Spiderbears",
+      "Vitezrok-Sochi-Petrakova"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Great Woods Festival *Ranzol's yearly gathering* The festival opens at dawn with wooden instruments. People wear costumes of carved wood that make music as they walk. There is a hunt for locals only, a fishing contest, a woodworking competition, a market and a feast. The old Governor never came. T"
+  },
+  {
+    "id": "990001:Halko-and-Tolgi",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Halko-and-Tolgi",
+    "title": "Halko and Tolgi",
+    "category": "npc",
+    "summary": "Two locals hired from a Ranzol bar as the House's ears in town.",
+    "tags": [
+      "npc",
+      "ranzol"
+    ],
+    "aliases": [
+      "Halko",
+      "Tolgi"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata"
+    ],
+    "playerLinks": [
+      "House Pakata"
+    ],
+    "backlinks": [
+      "Session-2-Removing-the-Governor"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Halko and Tolgi *Consultants to [[House Pakata]]* The council met them in a bar, complaining that the Governor \"milks us dry\". Hired as consultants, they followed a mysterious crate into the forest, found someone releasing bears, and shot one to bring back. They have also been talked into checking"
+  },
+  {
+    "id": "990001:House-Bojalari",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "House-Bojalari",
+    "title": "House Bojalari",
+    "category": "organization",
+    "summary": "Imperial courtiers with a lavish new estate and a second job as spies.",
+    "tags": [
+      "organization",
+      "house"
+    ],
+    "aliases": [
+      "Bojalari"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Arconom II",
+      "Olen Bojalari",
+      "Session 28 - The Bojalari Gala"
+    ],
+    "playerLinks": [
+      "Arconom II",
+      "Olen Bojalari",
+      "Session 28 - The Bojalari Gala"
+    ],
+    "backlinks": [
+      "Campaign",
+      "Olen-Bojalari",
+      "Session-28-The-Bojalari-Gala",
+      "Vezir-Premek-Pradish"
+    ],
+    "keyLinks": [],
+    "excerpt": "# House Bojalari *Minor house, courtiers to House Corrino* The Bojalari built a grand resort estate on [[Arconom II]], two years in the making, with stonework, columns and gardens. The council assumes that courtiers listen for the Emperor. - [[Olen Bojalari]] - Lemile Bojalari, who speaks for the fa"
+  },
+  {
+    "id": "990001:House-Cassander",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "House-Cassander",
+    "title": "House Cassander",
+    "category": "organization",
+    "summary": "Dreva's rival, behind much of the smuggling and the face dancer in Pakata's ranks.",
+    "tags": [
+      "organization",
+      "house",
+      "antagonist"
+    ],
+    "aliases": [
+      "Cassander"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Dreva",
+      "Governor Moritz",
+      "Tindaris Mellia",
+      "Regald Farm"
+    ],
+    "playerLinks": [
+      "House Dreva",
+      "Governor Moritz",
+      "Tindaris Mellia",
+      "Regald Farm"
+    ],
+    "backlinks": [
+      "Campaign",
+      "Deral-Gedikja",
+      "Edoab-Jak",
+      "Gaius-III",
+      "Gemmek-Edabam",
+      "Governor-Moritz",
+      "House-Destro",
+      "Invasive-Species",
+      "Lady-Phylinia-Edabam",
+      "Sacha-Destro",
+      "Session-3-They-Took-Our-Loot",
+      "Session-8-Well-That-Escalated-Quickly",
+      "Tindaris-Mellia"
+    ],
+    "keyLinks": [],
+    "excerpt": "# House Cassander *Rival of [[House Dreva]]* Cassander sold contraband to [[Governor Moritz]], held his wife hostage, and used [[Tindaris Mellia]] as a go-between. Its patron is House Hagal, whose planet supplied the altered plants found at the [[Regald Farm]]. Lady Indeera Cassander is under the Em"
+  },
+  {
+    "id": "990001:House-Destro",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "House-Destro",
+    "title": "House Destro",
+    "category": "organization",
+    "summary": "Fallen house whose survivors became House Pakata.",
+    "tags": [
+      "organization",
+      "house"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Cassander",
+      "House Dreva",
+      "House Pakata",
+      "Sacha Destro",
+      "Tsu'chaki",
+      "Ostaline Destro"
+    ],
+    "playerLinks": [
+      "House Cassander",
+      "House Dreva",
+      "House Pakata",
+      "Sacha Destro",
+      "Tsu'chaki",
+      "Ostaline Destro"
+    ],
+    "backlinks": [
+      "Campaign",
+      "House-Pakata",
+      "Session-22-Space",
+      "Tsuchaki"
+    ],
+    "keyLinks": [],
+    "excerpt": "# House Destro [[House Cassander]] all but destroyed Destro. [[House Dreva]] captured what was left, then adopted it as [[House Pakata]]. As far as the Imperium is concerned there is no claim left on Destro's old lands. ## The Siblings - [[Sacha Destro]], the eldest - [[Tsu'chaki]] - Eliazer, said t"
+  },
+  {
+    "id": "990001:House-Dreva",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "House-Dreva",
+    "title": "House Dreva",
+    "category": "organization",
+    "summary": "The house that rules Arconom II and holds House Pakata's oath.",
+    "tags": [
+      "organization",
+      "house"
+    ],
+    "aliases": [
+      "Dreva"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Arconom II",
+      "House Pakata",
+      "Desil Edabam",
+      "Baron Kylen II",
+      "Lady Elise Spinette",
+      "Lady Amelie Berreth",
+      "Ramillies",
+      "Otokar Dreva",
+      "Gaius III"
+    ],
+    "playerLinks": [
+      "Arconom II",
+      "House Pakata",
+      "Desil Edabam",
+      "Baron Kylen II",
+      "Lady Elise Spinette",
+      "Lady Amelie Berreth",
+      "Ramillies",
+      "Otokar Dreva",
+      "Gaius III"
+    ],
+    "backlinks": [
+      "Arcos-City",
+      "Baron-Kylen-II",
+      "Campaign",
+      "Campaign",
+      "Edoab-Jak",
+      "Gaius-III",
+      "Governor-Moritz",
+      "House-Cassander",
+      "House-Destro",
+      "House-Pakata",
+      "Lady-Amelie-Berreth",
+      "Lady-Elise-Spinette",
+      "Lady-Phylinia-Edabam",
+      "Miara-Pradish",
+      "Otokar-Dreva",
+      "Sacha-Destro",
+      "Ser-Jozef-Sulezc",
+      "Session-19-We-Will-Do-It-Ourselves",
+      "Session-4-Invasive-Plants",
+      "The-Confederacy",
+      "The-Movement",
+      "The-Untitled-Book",
+      "The-Verge",
+      "Timeline",
+      "Tsuchaki",
+      "Ulenia-Zadek",
+      "Vasko-Fedogan",
+      "Vezir-Premek-Pradish"
+    ],
+    "keyLinks": [],
+    "excerpt": "# House Dreva *Ruling house of [[Arconom II]]* Dreva created [[House Pakata]] and holds its contract. It wants to be known for tourism and woodcraft and for nothing else. After [[Desil Edabam]]'s fall it claimed all the land on the moon. ## People - [[Baron Kylen II]] - [[Lady Elise Spinette]], spym"
+  },
+  {
+    "id": "990001:House-Edabam",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "House-Edabam",
+    "title": "House Edabam",
+    "category": "organization",
+    "summary": "Small, ambitious house from the dark side, with a talent for returning from the dead.",
+    "tags": [
+      "organization",
+      "house"
+    ],
+    "aliases": [
+      "Edabam"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Desil Edabam",
+      "Lady Phylinia Edabam",
+      "Mira Sveta",
+      "Gemmek Edabam"
+    ],
+    "playerLinks": [
+      "Desil Edabam",
+      "Lady Phylinia Edabam",
+      "Mira Sveta",
+      "Gemmek Edabam"
+    ],
+    "backlinks": [
+      "Campaign",
+      "Desil-Edabam",
+      "Lady-Phylinia-Edabam",
+      "Mira-Sveta"
+    ],
+    "keyLinks": [],
+    "excerpt": "# House Edabam Edabam survived [[Desil Edabam]]'s coup attempt and is rebuilding its standing. ## People - [[Lady Phylinia Edabam]], envoy - [[Mira Sveta]], head of guards - [[Gemmek Edabam]], cloning scientist - Kevial Edabam, who was believed dead and may have a claim to lead the house A ship carr"
+  },
+  {
+    "id": "990001:House-Kendrick",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "House-Kendrick",
+    "title": "House Kendrick",
+    "category": "organization",
+    "summary": "Medical house with a trade deal, a jailed doctor and a hidden Destro bride.",
+    "tags": [
+      "organization",
+      "house"
+    ],
+    "aliases": [
+      "Kendrick"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Lady Elise Spinette",
+      "Ostaline Destro",
+      "Findoli Kendrick",
+      "Tsu'chaki",
+      "Lord Brezard",
+      "Sacha Destro",
+      "Governor Moritz",
+      "Sbalat"
+    ],
+    "playerLinks": [
+      "Lady Elise Spinette",
+      "Ostaline Destro",
+      "Findoli Kendrick",
+      "Tsu'chaki",
+      "Lord Brezard",
+      "Sacha Destro",
+      "Governor Moritz",
+      "Sbalat"
+    ],
+    "backlinks": [
+      "Baron-Kylen-II",
+      "Campaign",
+      "Findoli-Kendrick",
+      "Gemmek-Edabam",
+      "Lord-Brezard",
+      "Open-Threads",
+      "Ostaline-Destro",
+      "Sbalat",
+      "Session-28-The-Bojalari-Gala",
+      "Session-4-Invasive-Plants",
+      "Timeline",
+      "Tsuchaki"
+    ],
+    "keyLinks": [],
+    "excerpt": "# House Kendrick Kendrick trades medical resources for military support. Baron Kylen I was in its care on an asteroid until [[Lady Elise Spinette]] went to get him out. ## Known Family - Carlos Kendrick, head of the family, married to [[Ostaline Destro]] - [[Findoli Kendrick]], his son, the Suk doct"
+  },
+  {
+    "id": "990001:House-Pakata",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "House-Pakata",
+    "title": "House Pakata",
+    "category": "organization",
+    "summary": "Minor House of science and research, a hand of House Dreva seated at Ranzol.",
+    "tags": [
+      "organization",
+      "house",
+      "player-house"
+    ],
+    "aliases": [
+      "Pakata"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Dreva",
+      "House Destro",
+      "Ranzol",
+      "Gradna Sjegovbli",
+      "Edoab Jak",
+      "Preska Jaro",
+      "Arcos City",
+      "The Spiderbear Ranch",
+      "The Verge Warehouse",
+      "Tsu'chaki",
+      "Sacha Destro",
+      "Vezir Premek Pradish",
+      "Vezir Liam Dubravko",
+      "Lady Sindol Dreva-Pakata",
+      "Marshal Tadeas Bakalar",
+      "Vitezrok Sochi Petrakova",
+      "Tindaris Mellia",
+      "Ulia Macek",
+      "Jeaga Bindak",
+      "Podira Galic",
+      "Sujat Alexei Volkov",
+      "Zaldja Borag",
+      "Ser Jozef Sulezc"
+    ],
+    "playerLinks": [
+      "House Dreva",
+      "House Destro",
+      "Ranzol",
+      "Gradna Sjegovbli",
+      "Edoab Jak",
+      "Preska Jaro",
+      "Arcos City",
+      "The Spiderbear Ranch",
+      "The Verge Warehouse",
+      "Tsu'chaki",
+      "Sacha Destro",
+      "Vezir Premek Pradish",
+      "Vezir Liam Dubravko",
+      "Lady Sindol Dreva-Pakata",
+      "Marshal Tadeas Bakalar",
+      "Vitezrok Sochi Petrakova",
+      "Tindaris Mellia",
+      "Ulia Macek",
+      "Jeaga Bindak",
+      "Podira Galic",
+      "Sujat Alexei Volkov",
+      "Zaldja Borag",
+      "Ser Jozef Sulezc"
+    ],
+    "backlinks": [
+      "Arconom-II",
+      "Campaign",
+      "Deral-Gedikja",
+      "Halko-and-Tolgi",
+      "House-Destro",
+      "House-Dreva",
+      "Jeaga-Bindak",
+      "Lady-Sindol-Dreva-Pakata",
+      "Lubravko",
+      "Marshal-Tadeas-Bakalar",
+      "Podira-Galic",
+      "Ranzol",
+      "Sacha-Destro",
+      "Ser-Jozef-Sulezc",
+      "Session-1-The-Governor-Is-Clearly-Dirty",
+      "Sujat-Alexei-Volkov",
+      "Timeline",
+      "Tindaris-Mellia",
+      "Tsuchaki",
+      "Ulia-Macek",
+      "Vezir-Liam-Dubravko",
+      "Vezir-Premek-Pradish",
+      "Vitezrok-Sochi-Petrakova",
+      "Zaldja-Borag"
+    ],
+    "keyLinks": [],
+    "excerpt": "# House Pakata *Minor House, sworn to [[House Dreva]]* House Pakata was raised from what was left of [[House Destro]] and given [[Ranzol]] to govern. Its declared work is science. In practice its council spends as much time on smugglers, arson and family politics. ## House Sheet | Domain | Area | Re"
+  },
+  {
+    "id": "990001:Ildlja-Sadiomar",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Ildlja-Sadiomar",
+    "title": "Ildlja Sadiomar",
+    "category": "npc",
+    "summary": "Nobleman from Arconom I, first met while poaching.",
+    "tags": [
+      "npc",
+      "arconom-i"
+    ],
+    "aliases": [
+      "Ildja Sadiomar",
+      "Ilja Sadiomar"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Arconom I",
+      "Zaldja Borag",
+      "Marshal Tadeas Bakalar",
+      "Lady Sindol Dreva-Pakata"
+    ],
+    "playerLinks": [
+      "Arconom I",
+      "Zaldja Borag",
+      "Marshal Tadeas Bakalar",
+      "Lady Sindol Dreva-Pakata"
+    ],
+    "backlinks": [
+      "Session-22-Space",
+      "Timeline",
+      "Zaldja-Borag"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Ildlja Sadiomar *Of the Sadiomar family of Arcoza, on [[Arconom I]]* [[Zaldja Borag|Zaldja]] and [[Marshal Tadeas Bakalar|Tadeas]] caught him hauling poached game. Terrified of [[Lady Sindol Dreva-Pakata|Sindol]], he paid five times the fine and fled. His daughter Laria apologised for him when Sin"
+  },
+  {
+    "id": "990001:Invasive-Species",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Invasive-Species",
+    "title": "Invasive Species",
+    "category": "lore",
+    "summary": "Altered plants and animals released on the moon.",
+    "tags": [
+      "lore",
+      "mystery"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Deral Gedikja",
+      "Regald Farm",
+      "House Cassander",
+      "Spiderbears",
+      "Gemmek Edabam"
+    ],
+    "playerLinks": [
+      "Deral Gedikja",
+      "Regald Farm",
+      "House Cassander",
+      "Spiderbears",
+      "Gemmek Edabam"
+    ],
+    "backlinks": [
+      "Deral-Gedikja",
+      "Dolkin-Sea",
+      "Regald-Farm",
+      "The-Institute",
+      "Zaldja-Borag"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Invasive Species ## Plants [[Deral Gedikja]] found nine foreign species at the [[Regald Farm]], apparently from nine planets. They came by way of House Hagal, patron of [[House Cassander]], and their DNA had been changed on purpose. ## Animals Someone was also releasing strange bears into the fore"
+  },
+  {
+    "id": "990001:Istina-Cuvi",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Istina-Cuvi",
+    "title": "Istina Cuvi",
+    "category": "npc",
+    "summary": "Spy who lived in a hidden room in the Pakata estate.",
+    "tags": [
+      "npc",
+      "cult",
+      "antagonist"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Velka Bo Gmor",
+      "Ranzol",
+      "Gradna Sjegovbli"
+    ],
+    "playerLinks": [
+      "Velka Bo Gmor",
+      "Ranzol",
+      "Gradna Sjegovbli"
+    ],
+    "backlinks": [
+      "Gradna-Sjegovbli",
+      "Podira-Galic",
+      "Session-13-The-Vezirs-Confession",
+      "Velka-Bo-Gmor",
+      "Vezir-Liam-Dubravko"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Istina Cuvi *\"The guardian of truth\", agent of [[Velka Bo Gmor]]* Someone had been sleeping in a hidden room in the estate and watching the council. The House moved the coded dots that marked the door, waited, and caught Istina. Istina had been reporting on [[Ranzol]] since the Governor's day, to "
+  },
+  {
+    "id": "990001:Jeaga-Bindak",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Jeaga-Bindak",
+    "title": "Jeaga Bindak",
+    "category": "npc",
+    "summary": "Treasurer of House Pakata since its founding.",
+    "tags": [
+      "npc",
+      "house-pakata"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata"
+    ],
+    "playerLinks": [
+      "House Pakata"
+    ],
+    "backlinks": [
+      "House-Pakata"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Jeaga Bindak *Treasurer of [[House Pakata]]* Jeaga has held the post since the House's first session."
+  },
+  {
+    "id": "990001:Klicker",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Klicker",
+    "title": "Klicker",
+    "category": "location",
+    "summary": "Small salt-ocean moon of deep-sea divers.",
+    "tags": [
+      "location",
+      "moon"
+    ],
+    "aliases": [
+      "Klićker"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Lady Sindol Dreva-Pakata"
+    ],
+    "playerLinks": [
+      "Lady Sindol Dreva-Pakata"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Klicker The smallest moon, oceanic, very salty and geothermal. [[Lady Sindol Dreva-Pakata|Sindol]] made friends among its deep-sea divers. Maia keeps order among them and acts as their judge. They use currency only with offworlders."
+  },
+  {
+    "id": "990001:Lady-Amelie-Berreth",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Lady-Amelie-Berreth",
+    "title": "Lady Amelie Berreth",
+    "category": "npc",
+    "summary": "Seneschal of House Dreva, who handles Pakata's contract and lineage.",
+    "tags": [
+      "npc",
+      "house-dreva"
+    ],
+    "aliases": [
+      "Lady Amalie Bareth",
+      "Lady Amalie"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Dreva",
+      "Sacha Destro",
+      "Lady Sindol Dreva-Pakata"
+    ],
+    "playerLinks": [
+      "House Dreva",
+      "Sacha Destro",
+      "Lady Sindol Dreva-Pakata"
+    ],
+    "backlinks": [
+      "House-Dreva"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Lady Amelie Berreth *Sénéchale of [[House Dreva]]* Lady Amelie wrote to confirm Dreva's full support for [[Sacha Destro]] and to offer a new contract. She has spoken with the council about reassigning House Pakata's lineage, and once told [[Lady Sindol Dreva-Pakata|Sindol]] about her ties to House"
+  },
+  {
+    "id": "990001:Lady-Elise-Spinette",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Lady-Elise-Spinette",
+    "title": "Lady Elise Spinette",
+    "category": "npc",
+    "summary": "Spymaster of House Dreva, and now Reverend Mother of a church she built from a cult.",
+    "tags": [
+      "npc",
+      "house-dreva"
+    ],
+    "aliases": [
+      "Lady Elise"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Dreva",
+      "Tindaris Mellia",
+      "Ulia Macek",
+      "Vezir Liam Dubravko",
+      "Velka Bo Gmor",
+      "Church of New Growth"
+    ],
+    "playerLinks": [
+      "House Dreva",
+      "Tindaris Mellia",
+      "Ulia Macek",
+      "Vezir Liam Dubravko",
+      "Velka Bo Gmor",
+      "Church of New Growth"
+    ],
+    "backlinks": [
+      "Church-of-New-Growth",
+      "Desil-Edabam",
+      "Findoli-Kendrick",
+      "House-Dreva",
+      "House-Kendrick",
+      "Lady-Sindol-Dreva-Pakata",
+      "Session-8-Well-That-Escalated-Quickly",
+      "Tindaris-Mellia",
+      "Ulia-Macek",
+      "Vezir-Liam-Dubravko",
+      "Vezir-Premek-Pradish"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Lady Elise Spinette *Spymaster of [[House Dreva]]* When the council needs to know something it cannot find out, it asks Lady Elise. She exposed [[Tindaris Mellia]], vetted [[Ulia Macek]], and ran the interrogation in which [[Vezir Liam Dubravko]] confessed. She also helped rescue Baron Kylen I fro"
+  },
+  {
+    "id": "990001:Lady-Phylinia-Edabam",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Lady-Phylinia-Edabam",
+    "title": "Lady Phylinia Edabam",
+    "category": "character",
+    "summary": "Envoy of House Edabam, whose marriage may raise her family's standing.",
+    "tags": [
+      "character",
+      "player-character",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Phylinia",
+      "Lady Philoenia",
+      "Lady Philena"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Edabam",
+      "Ranzol",
+      "Octiti Trulez",
+      "Gemmek Edabam",
+      "House Dreva",
+      "House Cassander"
+    ],
+    "playerLinks": [
+      "House Edabam",
+      "Ranzol",
+      "Octiti Trulez",
+      "Gemmek Edabam",
+      "House Dreva",
+      "House Cassander"
+    ],
+    "backlinks": [
+      "Gemmek-Edabam",
+      "House-Edabam",
+      "Mira-Sveta",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Lady Phylinia Edabam *Envoy of [[House Edabam]]* Phylinia arrived in [[Ranzol]] by a fine ornithopter and was put up in the estate. She toured the market to hear what people thought of Pakata, and offered to ask a historical society about [[Octiti Trulez]]. [[Gemmek Edabam]], the scientist once kn"
+  },
+  {
+    "id": "990001:Lady-Sindol-Dreva-Pakata",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Lady-Sindol-Dreva-Pakata",
+    "title": "Lady Sindol Dreva-Pakata",
+    "category": "character",
+    "summary": "The House's first Marshal, now its Envoy, with a network of spies and Fremen blood.",
+    "tags": [
+      "character",
+      "player-character",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Sindol",
+      "Lady Sindol"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Marshal Tadeas Bakalar",
+      "Lady Elise Spinette",
+      "The Verge",
+      "Batu",
+      "Ulia Macek",
+      "Sacha Destro",
+      "Ulenia Zadek",
+      "Ser Jozef Sulezc",
+      "Arconom I",
+      "Remik Dokim",
+      "Session 28 - The Bojalari Gala"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Marshal Tadeas Bakalar",
+      "Lady Elise Spinette",
+      "The Verge",
+      "Batu",
+      "Ulia Macek",
+      "Sacha Destro",
+      "Ulenia Zadek",
+      "Ser Jozef Sulezc",
+      "Arconom I",
+      "Remik Dokim",
+      "Session 28 - The Bojalari Gala"
+    ],
+    "backlinks": [
+      "Arconom-I",
+      "Bregasna-Vata",
+      "Campaign",
+      "Desil-Edabam",
+      "House-Pakata",
+      "Ildlja-Sadiomar",
+      "Klicker",
+      "Lady-Amelie-Berreth",
+      "Remik-Dokim",
+      "Sacha-Destro",
+      "Ser-Jozef-Sulezc",
+      "Session-4-Invasive-Plants",
+      "Timeline",
+      "Ulenia-Zadek",
+      "Ulia-Macek",
+      "Vanja-Zidari",
+      "Vezir-Liam-Dubravko"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Lady Sindol Dreva-Pakata *Envoy of [[House Pakata]], formally Lady Sindol Mon-Edro Dreva* Sindol began as Marshal and moved to Envoy when [[Marshal Tadeas Bakalar]] arrived. She built the House's first spy network and is its main line to [[Lady Elise Spinette]]. ## In the Campaign - Studied the sh"
+  },
+  {
+    "id": "990001:Lord-Brezard",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Lord-Brezard",
+    "title": "Lord Brezard",
+    "category": "npc",
+    "summary": "Outdoorsy Kendrick lord who married Sacha Destro.",
+    "tags": [
+      "npc",
+      "house-kendrick",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Brezard III"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Sacha Destro",
+      "House Kendrick",
+      "Marshal Tadeas Bakalar",
+      "Gemmek Edabam"
+    ],
+    "playerLinks": [
+      "Sacha Destro",
+      "House Kendrick",
+      "Marshal Tadeas Bakalar",
+      "Gemmek Edabam"
+    ],
+    "backlinks": [
+      "House-Kendrick",
+      "Sacha-Destro",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Lord Brezard *Husband of [[Sacha Destro]], from [[House Kendrick]]* The council weighed several matches for Sacha. Brezard offered a route into pharmaceuticals. He is active, fond of the outdoors and of ordinary people, and gets on well with [[Marshal Tadeas Bakalar|Tadeas]]. One of his cousins, I"
+  },
+  {
+    "id": "990001:Lubravko",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Lubravko",
+    "title": "Lubravko",
+    "category": "npc",
+    "summary": "Pakata guard who stabbed Tindaris and then killed himself.",
+    "tags": [
+      "npc",
+      "ranzol",
+      "cult"
+    ],
+    "aliases": [
+      "Luba"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Tindaris Mellia"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Tindaris Mellia"
+    ],
+    "backlinks": [
+      "Session-8-Well-That-Escalated-Quickly",
+      "Tindaris-Mellia",
+      "Velka-Bo-Gmor"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Lubravko *Guard of [[House Pakata]]* During the ambush Lubravko rushed in, stabbed [[Tindaris Mellia]], shouted \"death to the traitor\" and cut his own throat. His knife carried a Drevan saying: \"out of the ashes of roots, the new tree will grow\". His widow said he had been strange for weeks. Eskar"
+  },
+  {
+    "id": "990001:Marshal-Tadeas-Bakalar",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Marshal-Tadeas-Bakalar",
+    "title": "Marshal Tadeas Bakalar",
+    "category": "character",
+    "summary": "Former Spacing Guild security man who became Marshal of House Pakata.",
+    "tags": [
+      "character",
+      "player-character",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Tadeas"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Vezir Premek Pradish",
+      "Regald Farm",
+      "Tindaris Mellia",
+      "The Verge Warehouse",
+      "Ranzol",
+      "Arcos City"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Vezir Premek Pradish",
+      "Regald Farm",
+      "Tindaris Mellia",
+      "The Verge Warehouse",
+      "Ranzol",
+      "Arcos City"
+    ],
+    "backlinks": [
+      "Campaign",
+      "House-Pakata",
+      "Ildlja-Sadiomar",
+      "Lady-Sindol-Dreva-Pakata",
+      "Lord-Brezard",
+      "Mira-Sveta",
+      "Regald-Farm",
+      "Roget",
+      "Sacha-Destro",
+      "Session-8-Well-That-Escalated-Quickly",
+      "The-Verge-Warehouse",
+      "Timeline",
+      "Vasko-Fedogan",
+      "Vitezrok-Sochi-Petrakova",
+      "Zadek-Family"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Marshal Tadeas Bakalar *Marshal of [[House Pakata]]* Tadeas came to [[Vezir Premek Pradish|Premek]] looking for new work, with small-squad experience and a gift for training recruits. Soon after, four men jumped him on the walk home. He beat them all. They were from a secret sect of the Spacing Gu"
+  },
+  {
+    "id": "990001:Miara-Pradish",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Miara-Pradish",
+    "title": "Miara Pradish",
+    "category": "npc",
+    "summary": "Castellan of Dasidro on Arconom I, and a distant cousin of Premek.",
+    "tags": [
+      "npc",
+      "arconom-i"
+    ],
+    "aliases": [
+      "Maria Pradish",
+      "Lady Pradish"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Arconom I",
+      "House Dreva",
+      "Ranzol",
+      "Vezir Premek Pradish"
+    ],
+    "playerLinks": [
+      "Arconom I",
+      "House Dreva",
+      "Ranzol",
+      "Vezir Premek Pradish"
+    ],
+    "backlinks": [
+      "Arconom-I",
+      "Gemmek-Edabam",
+      "Otokar-Dreva",
+      "Session-25-The-Warehouse",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Miara Pradish *Castellan of Dasidro, on [[Arconom I]]* Miara runs a city of about 15,000 people. Over breakfast she asked the visitors why anyone should bend the knee to [[House Dreva]], and what they would get for it. She then came to [[Ranzol]] to meet [[Vezir Premek Pradish|Premek]], was given "
+  },
+  {
+    "id": "990001:Mira-Sveta",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Mira-Sveta",
+    "title": "Mira Sveta",
+    "category": "character",
+    "summary": "Head of guards for the Edabam family, who trades training and warnings with Pakata.",
+    "tags": [
+      "character",
+      "player-character",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Mira",
+      "Mirah"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Edabam",
+      "Marshal Tadeas Bakalar",
+      "Vitezrok Sochi Petrakova",
+      "Desil Edabam",
+      "Lady Phylinia Edabam",
+      "The Verge Warehouse"
+    ],
+    "playerLinks": [
+      "House Edabam",
+      "Marshal Tadeas Bakalar",
+      "Vitezrok Sochi Petrakova",
+      "Desil Edabam",
+      "Lady Phylinia Edabam",
+      "The Verge Warehouse"
+    ],
+    "backlinks": [
+      "House-Edabam",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Mira Sveta *Čuvar, head of guards for [[House Edabam]]* Mira asked for a private meeting with [[Marshal Tadeas Bakalar|Tadeas]] and [[Vitezrok Sochi Petrakova|Sochi]] just after the Vezir's death, and got Tadeas at his lowest. She has been a friend of the House since. ## In the Campaign - Spent a "
+  },
+  {
+    "id": "990001:Mugaret",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Mugaret",
+    "title": "Mugaret",
+    "category": "npc",
+    "summary": "Mushroom farmer from Preska Jaro, better known as Mushroom Maggie.",
+    "tags": [
+      "npc",
+      "ally"
+    ],
+    "aliases": [
+      "Mushroom Maggie",
+      "Maggie"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Vezir Liam Dubravko",
+      "Preska Jaro",
+      "Ranzol",
+      "The Verge"
+    ],
+    "playerLinks": [
+      "Vezir Liam Dubravko",
+      "Preska Jaro",
+      "Ranzol",
+      "The Verge"
+    ],
+    "backlinks": [
+      "The-Verge"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Mugaret *Mushroom farmer, of the Lazh Bedoy family* [[Vezir Liam Dubravko|Dubravko]] met Mugaret in a bar in [[Preska Jaro]] and talked the farmer into visiting [[Ranzol]]. Mugaret says the caves along [[The Verge]] may be good for growing mushrooms. The widespread Lazh Bedoy family keeps turning "
+  },
+  {
+    "id": "990001:Octiti-Trulez",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Octiti-Trulez",
+    "title": "Octiti Trulez",
+    "category": "organization",
+    "summary": "Eco-extremists who set Ranzol on fire. The name means cleanse the dry rot.",
+    "tags": [
+      "organization",
+      "radicals",
+      "antagonist"
+    ],
+    "aliases": [
+      "Očtiti Trulež"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Ranzol",
+      "Ranzol Wall",
+      "Zaldja Borag"
+    ],
+    "playerLinks": [
+      "Ranzol",
+      "Ranzol Wall",
+      "Zaldja Borag"
+    ],
+    "backlinks": [
+      "Campaign",
+      "Lady-Phylinia-Edabam",
+      "Ranzol-Wall",
+      "Session-17-Ranzol-Burns"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Octiti Trulez *Očtiti Trulež, \"cleanse the dry rot\"* Nobody had heard of them until [[Ranzol]] burned. A prisoner said they were angry at Dreva's damage to the land and at the [[Ranzol Wall]], and had targets in five other cities. Six people were recruited at a bunker in the woods, and two never s"
+  },
+  {
+    "id": "990001:Olen-Bojalari",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Olen-Bojalari",
+    "title": "Olen Bojalari",
+    "category": "npc",
+    "summary": "Host of the Bojalari estate, and by reputation a killer for the Emperor.",
+    "tags": [
+      "npc",
+      "house-bojalari"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Bojalari",
+      "Vezir Premek Pradish"
+    ],
+    "playerLinks": [
+      "House Bojalari",
+      "Vezir Premek Pradish"
+    ],
+    "backlinks": [
+      "House-Bojalari",
+      "Session-28-The-Bojalari-Gala"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Olen Bojalari *Of [[House Bojalari]]* The House's information credits Olen with at least 18 kills, and guesses that a mistake sent him somewhere this quiet. He likes gin. [[Vezir Premek Pradish|Premek]] brought him some and got a moment of approval before being dismissed. Lemile Bojalari gave the "
+  },
+  {
+    "id": "990001:Open-Threads",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Open-Threads",
+    "title": "Open Threads",
+    "category": "lore",
+    "summary": "Questions the notes leave open, and places where they disagree.",
+    "tags": [
+      "lore",
+      "gm-notes"
+    ],
+    "aliases": [],
+    "visibility": "gm",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 28 - The Bojalari Gala",
+      "House Kendrick",
+      "Ostaline Destro",
+      "The Untitled Book",
+      "The Roveri",
+      "Spiderbears",
+      "Ranzol",
+      "Vezir Liam Dubravko",
+      "Sacha Destro",
+      "Arcos City",
+      "Bregasna Vata",
+      "Velka Bo Gmor",
+      "Tindaris Mellia"
+    ],
+    "playerLinks": [
+      "Session 28 - The Bojalari Gala",
+      "House Kendrick",
+      "Ostaline Destro",
+      "The Untitled Book",
+      "The Roveri",
+      "Spiderbears",
+      "Ranzol",
+      "Vezir Liam Dubravko",
+      "Sacha Destro",
+      "Arcos City",
+      "Bregasna Vata",
+      "Velka Bo Gmor",
+      "Tindaris Mellia"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Open Threads ## Unanswered in Play - Who were the two impostors at the [[Session 28 - The Bojalari Gala|gala]]? - What is [[House Kendrick]] planning, and what does [[Ostaline Destro]] want? - Who wrote [[The Untitled Book]]? - Who employs [[The Roveri]] now? - What is happening to the wild [[Spid"
+  },
+  {
+    "id": "990001:Ostaline-Destro",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Ostaline-Destro",
+    "title": "Ostaline Destro",
+    "category": "npc",
+    "summary": "The Gospodar's sister, reported dead and actually married into House Kendrick.",
+    "tags": [
+      "npc",
+      "house-destro",
+      "house-kendrick"
+    ],
+    "aliases": [
+      "Ostelline",
+      "Osteline"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Tsu'chaki",
+      "House Kendrick",
+      "Findoli Kendrick"
+    ],
+    "playerLinks": [
+      "Tsu'chaki",
+      "House Kendrick",
+      "Findoli Kendrick"
+    ],
+    "backlinks": [
+      "House-Destro",
+      "House-Kendrick",
+      "Open-Threads",
+      "Tsuchaki"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Ostaline Destro *Youngest sister of [[Tsu'chaki]], wife of Carlos Kendrick* Tsu'chaki was told Ostaline was dead. A spy sent to look at [[House Kendrick]] found her married to its head. Tsu'chaki calls her extremely deceitful and not to be trusted, and suspected that [[Findoli Kendrick]] was her s"
+  },
+  {
+    "id": "990001:Otokar-Dreva",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Otokar-Dreva",
+    "title": "Otokar Dreva",
+    "category": "npc",
+    "summary": "Dreva's envoy to the Confederacy signing and a regular guest at Ranzol.",
+    "tags": [
+      "npc",
+      "house-dreva"
+    ],
+    "aliases": [
+      "Otakar"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Dreva",
+      "The Confederacy",
+      "Vasko Fedogan",
+      "Miara Pradish"
+    ],
+    "playerLinks": [
+      "House Dreva",
+      "The Confederacy",
+      "Vasko Fedogan",
+      "Miara Pradish"
+    ],
+    "backlinks": [
+      "House-Dreva"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Otokar Dreva *Envoy of [[House Dreva]]* Otokar represented Dreva at the signing of [[The Confederacy]] articles. He heard the complaints about [[Vasko Fedogan]]'s troops, came to the party for [[Miara Pradish]], and valued Pakata's work explaining Arconom II to people from the other moons."
+  },
+  {
+    "id": "990001:Podira-Galic",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Podira-Galic",
+    "title": "Podira Galic",
+    "category": "npc",
+    "summary": "Science Administrator of House Pakata, named as a target by the cult.",
+    "tags": [
+      "npc",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Podira Galić"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Istina Cuvi",
+      "Velka Bo Gmor"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Istina Cuvi",
+      "Velka Bo Gmor"
+    ],
+    "backlinks": [
+      "House-Pakata"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Podira Galic *Science Administrator of [[House Pakata]]* After [[Istina Cuvi]]'s death, a warning said that [[Velka Bo Gmor]] would try to kill Podira."
+  },
+  {
+    "id": "990001:Preska-Jaro",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Preska-Jaro",
+    "title": "Preska Jaro",
+    "category": "location",
+    "summary": "Town of noble estates, a monastery and the Confederacy's guild hall.",
+    "tags": [
+      "location",
+      "town"
+    ],
+    "aliases": [
+      "Prekazo Jaro",
+      "Preska Zaro"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Ranzol",
+      "The Confederacy"
+    ],
+    "playerLinks": [
+      "Ranzol",
+      "The Confederacy"
+    ],
+    "backlinks": [
+      "Arconom-II",
+      "Campaign",
+      "House-Pakata",
+      "Mugaret",
+      "Ranzol-Wall",
+      "Session-2-Removing-the-Governor",
+      "The-Confederacy",
+      "Timeline",
+      "Vezir-Liam-Dubravko"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Preska Jaro Three days south of [[Ranzol]] by land. The Governor sent his caravan here, and [[The Confederacy]] was signed here. - The Drevan estate, surrounded by those of other noble families - The Confederacy's guild hall - An Orange Catholic monastery that does not welcome questions - The Fedo"
+  },
+  {
+    "id": "990001:Ramillies",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Ramillies",
+    "title": "Ramillies",
+    "category": "character",
+    "summary": "Counsellor to Baron Kylen II and House Pakata's best friend at court.",
+    "tags": [
+      "character",
+      "player-character",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Legate Ramillies"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Baron Kylen II",
+      "Ranzol",
+      "Great Woods Festival",
+      "Vitezrok Sochi Petrakova",
+      "Vanja Zidari",
+      "Vasko Fedogan"
+    ],
+    "playerLinks": [
+      "Baron Kylen II",
+      "Ranzol",
+      "Great Woods Festival",
+      "Vitezrok Sochi Petrakova",
+      "Vanja Zidari",
+      "Vasko Fedogan"
+    ],
+    "backlinks": [
+      "House-Dreva",
+      "Session-10-The-Festival",
+      "Timeline",
+      "Tindaris-Mellia",
+      "Vezir-Premek-Pradish",
+      "Vitezrok-Sochi-Petrakova"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Ramillies *Legate and counsellor to [[Baron Kylen II]]* Ramillies visited early, wanting an estate, a science conference and a safari. He got land north of [[Ranzol]], two hours' walk from the sentry post, and hosted the conference during the [[Great Woods Festival]]. He later joined the Baron's P"
+  },
+  {
+    "id": "990001:Ranzol",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Ranzol",
+    "title": "Ranzol",
+    "category": "location",
+    "summary": "Fishing and tourism town that House Pakata governs.",
+    "tags": [
+      "location",
+      "town"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Dolkin Sea",
+      "Batu",
+      "The Lodge",
+      "Aldrich House",
+      "The Institute",
+      "Ranzol Wall",
+      "The Spiderbear Ranch",
+      "Boljek Family",
+      "Great Woods Festival",
+      "Session 17 - Ranzol Burns"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Dolkin Sea",
+      "Batu",
+      "The Lodge",
+      "Aldrich House",
+      "The Institute",
+      "Ranzol Wall",
+      "The Spiderbear Ranch",
+      "Boljek Family",
+      "Great Woods Festival",
+      "Session 17 - Ranzol Burns"
+    ],
+    "backlinks": [
+      "Arconom-II",
+      "Arconom-II",
+      "Batu",
+      "Boljek-Family",
+      "Campaign",
+      "Campaign",
+      "Dolkin-Sea",
+      "Governor-Moritz",
+      "House-Pakata",
+      "Istina-Cuvi",
+      "Lady-Phylinia-Edabam",
+      "Marshal-Tadeas-Bakalar",
+      "Miara-Pradish",
+      "Mugaret",
+      "Octiti-Trulez",
+      "Open-Threads",
+      "Preska-Jaro",
+      "Ramillies",
+      "Regald-Farm",
+      "Roget",
+      "Session-17-Ranzol-Burns",
+      "The-Lodge",
+      "The-Movement",
+      "The-Spiderbear-Ranch",
+      "Vanja-Zidari",
+      "Vasko-Fedogan"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Ranzol *Seat of [[House Pakata]], on the shore of the [[Dolkin Sea]]* Ranzol lives on fishing, hunting, woodcraft and visitors. Founded by people from [[Batu]], it has been rebuilt around its new House: a wall, a park, a research institute and a busier depot. ## Around Town - [[The Lodge]], for go"
+  },
+  {
+    "id": "990001:Ranzol-Wall",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Ranzol-Wall",
+    "title": "Ranzol Wall",
+    "category": "location",
+    "summary": "Town wall that brought hundreds of new people and made enemies too.",
+    "tags": [
+      "location",
+      "ranzol"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Preska Jaro",
+      "Session 17 - Ranzol Burns",
+      "Octiti Trulez"
+    ],
+    "playerLinks": [
+      "Preska Jaro",
+      "Session 17 - Ranzol Burns",
+      "Octiti Trulez"
+    ],
+    "backlinks": [
+      "Octiti-Trulez",
+      "Ranzol",
+      "Sujat-Alexei-Volkov",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Ranzol Wall People displaced from [[Preska Jaro]] were hired to build the wall, adding at least 200 to the town. Arsonists soaked one long section in accelerant during [[Session 17 - Ranzol Burns]], because [[Octiti Trulez]] hated it. It was finished by Session 21."
+  },
+  {
+    "id": "990001:Regald-Farm",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Regald-Farm",
+    "title": "Regald Farm",
+    "category": "location",
+    "summary": "Farm ruined by foreign plants and then burned down.",
+    "tags": [
+      "location",
+      "farm"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Invasive Species",
+      "Ranzol",
+      "Marshal Tadeas Bakalar",
+      "Vezir Liam Dubravko"
+    ],
+    "playerLinks": [
+      "Invasive Species",
+      "Ranzol",
+      "Marshal Tadeas Bakalar",
+      "Vezir Liam Dubravko"
+    ],
+    "backlinks": [
+      "Deral-Gedikja",
+      "House-Cassander",
+      "Invasive-Species",
+      "Marshal-Tadeas-Bakalar",
+      "Session-13-The-Vezirs-Confession",
+      "Timeline",
+      "Vezir-Liam-Dubravko"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Regald Farm Farmer Regald bought seeds at the market from a tall stranger and lost the farm to [[Invasive Species]]. The family agreed to move to [[Ranzol]] while the land was cleared. Before that could be done properly, four figures came at midnight and the farm burned to the ground. [[Marshal Ta"
+  },
+  {
+    "id": "990001:Remik-Dokim",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Remik-Dokim",
+    "title": "Remik Dokim",
+    "category": "npc",
+    "summary": "Information broker who brought Sindol news from Arrakis.",
+    "tags": [
+      "npc",
+      "arrakis"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Lady Sindol Dreva-Pakata"
+    ],
+    "playerLinks": [
+      "Lady Sindol Dreva-Pakata"
+    ],
+    "backlinks": [
+      "Lady-Sindol-Dreva-Pakata",
+      "Session-28-The-Bojalari-Gala"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Remik Dokim *Information broker* Remik asked for a private, secure meeting with [[Lady Sindol Dreva-Pakata|Sindol]] on the eve of the gala. Her sietch and five others had been destroyed, he said, and most surviving Fremen had fled to the deep desert. He once worked with her father, so this news wa"
+  },
+  {
+    "id": "990001:Roget",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Roget",
+    "title": "Roget",
+    "category": "npc",
+    "summary": "Giant of a man who ran the Ranzol depot, as his father did.",
+    "tags": [
+      "npc",
+      "ranzol"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Ranzol",
+      "Governor Moritz",
+      "Ser Jozef Sulezc",
+      "Zadek Family",
+      "Marshal Tadeas Bakalar"
+    ],
+    "playerLinks": [
+      "Ranzol",
+      "Governor Moritz",
+      "Ser Jozef Sulezc",
+      "Zadek Family",
+      "Marshal Tadeas Bakalar"
+    ],
+    "backlinks": [
+      "Ser-Jozef-Sulezc",
+      "Session-10-The-Festival",
+      "Session-17-Ranzol-Burns",
+      "Session-2-Removing-the-Governor",
+      "Zaldja-Borag"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Roget *Former depot master of [[Ranzol]]* Roget took small bribes from [[Governor Moritz]] to look away from one car per shipment. He liked that the new House dealt with him honestly. After the fire he was replaced by [[Ser Jozef Sulezc]], who found that Roget had been using House money to cover f"
+  },
+  {
+    "id": "990001:Sacha-Destro",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Sacha-Destro",
+    "title": "Sacha Destro",
+    "category": "npc",
+    "summary": "Eldest of the Destro siblings, found in hiding and now head of House Pakata.",
+    "tags": [
+      "npc",
+      "house-pakata",
+      "house-destro"
+    ],
+    "aliases": [
+      "Sasha Destro",
+      "Vezja Gaal"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "House Cassander",
+      "Lady Sindol Dreva-Pakata",
+      "Marshal Tadeas Bakalar",
+      "Arcos City",
+      "House Dreva",
+      "Lord Brezard"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "House Cassander",
+      "Lady Sindol Dreva-Pakata",
+      "Marshal Tadeas Bakalar",
+      "Arcos City",
+      "House Dreva",
+      "Lord Brezard"
+    ],
+    "backlinks": [
+      "Arcos-City",
+      "Campaign",
+      "House-Destro",
+      "House-Kendrick",
+      "House-Pakata",
+      "Lady-Amelie-Berreth",
+      "Lady-Sindol-Dreva-Pakata",
+      "Lord-Brezard",
+      "Open-Threads",
+      "Session-19-We-Will-Do-It-Ourselves",
+      "Timeline",
+      "Tsuchaki",
+      "Tsuchaki"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Sacha Destro *Gospodar of [[House Pakata]], also known as Vezja Gaal* Sacha hid from [[House Cassander]] under the name Vezja Gaal. [[Lady Sindol Dreva-Pakata|Sindol]] and [[Marshal Tadeas Bakalar|Tadeas]] found them in [[Arcos City]], in an elegant, well-guarded house in the middle of the slums. "
+  },
+  {
+    "id": "990001:Sbalat",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Sbalat",
+    "title": "Sbalat",
+    "category": "location",
+    "summary": "Moon ruled by the Kendrick family.",
+    "tags": [
+      "location",
+      "moon"
+    ],
+    "aliases": [
+      "Spalat"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Kendrick",
+      "Governor Moritz"
+    ],
+    "playerLinks": [
+      "House Kendrick",
+      "Governor Moritz"
+    ],
+    "backlinks": [
+      "Campaign",
+      "Governor-Moritz",
+      "House-Kendrick"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Sbalat [[House Kendrick]] rules here, and the family of [[Governor Moritz]] still lives on the moon. It has a coin economy. Danny, the not-quite-Suk doctor whom the Kendricks pay to serve Pakata, was born here."
+  },
+  {
+    "id": "990001:Ser-Jozef-Sulezc",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Ser-Jozef-Sulezc",
+    "title": "Ser Jozef Sulezc",
+    "category": "character",
+    "summary": "Premek's uncle, Transportation Master, and quietly a branch of the Drevan line.",
+    "tags": [
+      "character",
+      "player-character",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Josef",
+      "Uncle Josef",
+      "Jozef"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "House Dreva",
+      "Roget",
+      "Lady Sindol Dreva-Pakata",
+      "Ulenia Zadek",
+      "Arconom I"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "House Dreva",
+      "Roget",
+      "Lady Sindol Dreva-Pakata",
+      "Ulenia Zadek",
+      "Arconom I"
+    ],
+    "backlinks": [
+      "Arconom-I",
+      "Boljek-Family",
+      "Campaign",
+      "Church-of-New-Growth",
+      "House-Pakata",
+      "Lady-Sindol-Dreva-Pakata",
+      "Roget",
+      "Session-17-Ranzol-Burns",
+      "Timeline",
+      "Ulenia-Zadek",
+      "Vanja-Zidari",
+      "Vezir-Premek-Pradish"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Ser Jozef Sulezc *Advisor and Transportation Master of [[House Pakata]]* Jozef arrived from a family that harvests ice and salt. He vanished after his first party in Ranzol, having been put under house arrest over a connection to [[House Dreva]]. The council understood why later: the Sulezc line b"
+  },
+  {
+    "id": "990001:Session-1-The-Governor-Is-Clearly-Dirty",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Session-1-The-Governor-Is-Clearly-Dirty",
+    "title": "Session 1 - The Governor Is Clearly Dirty",
+    "category": "event",
+    "summary": "The new House meets its Governor and reads his ledgers.",
+    "tags": [
+      "event",
+      "session"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Governor Moritz",
+      "Vezir Premek Pradish",
+      "Aldrich House",
+      "Vezir Liam Dubravko",
+      "The Institute"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Governor Moritz",
+      "Vezir Premek Pradish",
+      "Aldrich House",
+      "Vezir Liam Dubravko",
+      "The Institute"
+    ],
+    "backlinks": [
+      "Campaign",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Session 1 - The Governor Is Clearly Dirty *Played 2025-05-07* In its first week [[House Pakata]] invited [[Governor Moritz|the Governor]] to a meeting. He did not enjoy having newcomers in his pool. - [[Vezir Premek Pradish|Premek]] found false entries in the books, about one in six pointing to th"
+  },
+  {
+    "id": "990001:Session-10-The-Festival",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Session-10-The-Festival",
+    "title": "Session 10 - The Festival",
+    "category": "event",
+    "summary": "Carved costumes, a drunk heckler and a spiderbear in the streets.",
+    "tags": [
+      "event",
+      "session"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Great Woods Festival",
+      "Gemmek Edabam",
+      "Vitezrok Sochi Petrakova",
+      "Ramillies",
+      "Roget"
+    ],
+    "playerLinks": [
+      "Great Woods Festival",
+      "Gemmek Edabam",
+      "Vitezrok Sochi Petrakova",
+      "Ramillies",
+      "Roget"
+    ],
+    "backlinks": [
+      "Great-Woods-Festival",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Session 10 - The Festival *Played 2025-09-24* The [[Great Woods Festival]] opened well. The master carver praised the House in his speech, while a drunk scientist, later known as [[Gemmek Edabam]], mocked the costumes. Then a spiderbear came toward town. - [[Vitezrok Sochi Petrakova|Sochi]] threw "
+  },
+  {
+    "id": "990001:Session-13-The-Vezirs-Confession",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Session-13-The-Vezirs-Confession",
+    "title": "Session 13 - The Vezir's Confession",
+    "category": "event",
+    "summary": "A hidden room, a captured spy and a confession nobody wanted.",
+    "tags": [
+      "event",
+      "session"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Ulia Macek",
+      "Istina Cuvi",
+      "Gradna Sjegovbli",
+      "Vezir Liam Dubravko",
+      "Regald Farm",
+      "Findoli Kendrick"
+    ],
+    "playerLinks": [
+      "Ulia Macek",
+      "Istina Cuvi",
+      "Gradna Sjegovbli",
+      "Vezir Liam Dubravko",
+      "Regald Farm",
+      "Findoli Kendrick"
+    ],
+    "backlinks": [
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Session 13 - The Vezir's Confession *Played 2025-11-05* Lady Elise came to council. [[Ulia Macek]] became House spymaster and a game warden was hired. Then Premek asked Elise to check his room for bugs, and the search spread to the whole estate. They found coded dots leading to a hidden room, a hu"
+  },
+  {
+    "id": "990001:Session-17-Ranzol-Burns",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Session-17-Ranzol-Burns",
+    "title": "Session 17 - Ranzol Burns",
+    "category": "event",
+    "summary": "Fires on every side of the town, and a group nobody has heard of.",
+    "tags": [
+      "event",
+      "session"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Ser Jozef Sulezc",
+      "Ranzol",
+      "Sujat Alexei Volkov",
+      "The Lodge",
+      "Roget",
+      "Octiti Trulez"
+    ],
+    "playerLinks": [
+      "Ser Jozef Sulezc",
+      "Ranzol",
+      "Sujat Alexei Volkov",
+      "The Lodge",
+      "Roget",
+      "Octiti Trulez"
+    ],
+    "backlinks": [
+      "Ranzol",
+      "Ranzol-Wall",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Session 17 - Ranzol Burns *Played 2026-01-28* A dinner for [[Ser Jozef Sulezc]]'s family ended with alarms. [[Ranzol]] was on fire at every edge. - Tadeas evacuated houses, then went after men spraying the docks. - Jozef flew stranded people out and recognised the spray as copper sulfate, a pestic"
+  },
+  {
+    "id": "990001:Session-19-We-Will-Do-It-Ourselves",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Session-19-We-Will-Do-It-Ourselves",
+    "title": "Session 19 - We Will Do It Ourselves",
+    "category": "event",
+    "summary": "Smugglers become hauliers again, and a lost sibling is found.",
+    "tags": [
+      "event",
+      "session"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Boljek Family",
+      "Ulenia Zadek",
+      "House Dreva",
+      "Zaldja Borag",
+      "The Roveri",
+      "Arcos City",
+      "Sacha Destro"
+    ],
+    "playerLinks": [
+      "Boljek Family",
+      "Ulenia Zadek",
+      "House Dreva",
+      "Zaldja Borag",
+      "The Roveri",
+      "Arcos City",
+      "Sacha Destro"
+    ],
+    "backlinks": [
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Session 19 - We Will Do It Ourselves *Played 2026-03-25* Tadeas wanted to blow up the smugglers' camp. The council sent a messenger instead. - The [[Boljek Family]] signed a treaty and went back to farming. - Sindol and Jozef met [[Ulenia Zadek]], who agreed to stop smuggling and work for [[House "
+  },
+  {
+    "id": "990001:Session-2-Removing-the-Governor",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Session-2-Removing-the-Governor",
+    "title": "Session 2 - Removing the Governor",
+    "category": "event",
+    "summary": "Scouting, bar gossip and an arrest beside a weapons shuttle.",
+    "tags": [
+      "event",
+      "session"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Aldrich House",
+      "Roget",
+      "Halko and Tolgi",
+      "The Movement",
+      "Preska Jaro",
+      "Baron Kylen II"
+    ],
+    "playerLinks": [
+      "Aldrich House",
+      "Roget",
+      "Halko and Tolgi",
+      "The Movement",
+      "Preska Jaro",
+      "Baron Kylen II"
+    ],
+    "backlinks": [
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Session 2 - Removing the Governor *Played 2025-05-21* The council watched the [[Aldrich House]]. It was better defended than expected, and a caravan had left the day before. - [[Roget]], the depot master, admitted that the Governor inspected some shipments himself and paid for silence. - In a bar "
+  },
+  {
+    "id": "990001:Session-22-Space",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Session-22-Space",
+    "title": "Session 22 - Space",
+    "category": "event",
+    "summary": "First official visit to Arconom I.",
+    "tags": [
+      "event",
+      "session"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Vanja Zidari",
+      "Arconom I",
+      "Ildlja Sadiomar",
+      "House Destro"
+    ],
+    "playerLinks": [
+      "Vanja Zidari",
+      "Arconom I",
+      "Ildlja Sadiomar",
+      "House Destro"
+    ],
+    "backlinks": [
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Session 22 - Space *Played 2026-05-06* [[Vanja Zidari]] flew over Ranzol looking for poachers, then took Sindol and Jozef to [[Arconom I]]. Their sensors were being jammed. They got through, and Sindol talked them into a landing site. Laria Sadiomar welcomed them to Arcoza and apologised for her f"
+  },
+  {
+    "id": "990001:Session-25-The-Warehouse",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Session-25-The-Warehouse",
+    "title": "Session 25 - The Warehouse",
+    "category": "event",
+    "summary": "A raid on the Verge during a party for a foreign guest.",
+    "tags": [
+      "event",
+      "session"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Gemmek Edabam",
+      "Miara Pradish",
+      "Vasko Fedogan",
+      "The Verge Warehouse"
+    ],
+    "playerLinks": [
+      "Gemmek Edabam",
+      "Miara Pradish",
+      "Vasko Fedogan",
+      "The Verge Warehouse"
+    ],
+    "backlinks": [
+      "The-Verge-Warehouse",
+      "Timeline",
+      "Vasko-Fedogan"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Session 25 - The Warehouse *Played 2026-06-17* While Premek and [[Gemmek Edabam]] prepared a welcome party for [[Miara Pradish]], Tadeas took [[Vasko Fedogan]]'s troops to [[The Verge Warehouse]]. He timed the raid for a delivery and bluffed most of the guards into giving up. Inside, it looked lik"
+  },
+  {
+    "id": "990001:Session-28-The-Bojalari-Gala",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Session-28-The-Bojalari-Gala",
+    "title": "Session 28 - The Bojalari Gala",
+    "category": "event",
+    "summary": "News from Arrakis, then a grand opening with uninvited guests.",
+    "tags": [
+      "event",
+      "session"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Remik Dokim",
+      "House Bojalari",
+      "Olen Bojalari",
+      "House Kendrick"
+    ],
+    "playerLinks": [
+      "Remik Dokim",
+      "House Bojalari",
+      "Olen Bojalari",
+      "House Kendrick"
+    ],
+    "backlinks": [
+      "House-Bojalari",
+      "Lady-Sindol-Dreva-Pakata",
+      "Open-Threads",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Session 28 - The Bojalari Gala *Played 2026-07-29* [[Remik Dokim]] came to tell Sindol that her sietch and five others on Arrakis had been destroyed. Then came the opening of the [[House Bojalari|Bojalari]] estate. - Premek gave [[Olen Bojalari]] a gift of gin and arranged a supply contract. - Joz"
+  },
+  {
+    "id": "990001:Session-3-They-Took-Our-Loot",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Session-3-They-Took-Our-Loot",
+    "title": "Session 3 - They Took Our Loot",
+    "category": "event",
+    "summary": "The Governor's caravan is caught and a hidden cousin steps forward.",
+    "tags": [
+      "event",
+      "session"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "The Verge",
+      "House Cassander",
+      "Gaius III"
+    ],
+    "playerLinks": [
+      "The Verge",
+      "House Cassander",
+      "Gaius III"
+    ],
+    "backlinks": [
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Session 3 - They Took Our Loot *Played 2025-06-04* Hidden shigawire showed caravans arriving at a facility in [[The Verge]]. In prison the Governor confessed to skimming 20 percent and to buying from [[House Cassander]]. The House caught his caravan and found its hideout rigged with bombs. Inside "
+  },
+  {
+    "id": "990001:Session-4-Invasive-Plants",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Session-4-Invasive-Plants",
+    "title": "Session 4 - Invasive Plants",
+    "category": "event",
+    "summary": "A ruined farm, a suspicious boat and a dinner invitation.",
+    "tags": [
+      "event",
+      "session"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Deral Gedikja",
+      "Bregasna Vata",
+      "Lady Sindol Dreva-Pakata",
+      "Batu",
+      "House Kendrick",
+      "Tsu'chaki",
+      "House Dreva"
+    ],
+    "playerLinks": [
+      "Deral Gedikja",
+      "Bregasna Vata",
+      "Lady Sindol Dreva-Pakata",
+      "Batu",
+      "House Kendrick",
+      "Tsu'chaki",
+      "House Dreva"
+    ],
+    "backlinks": [
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Session 4 - Invasive Plants *Played 2025-06-18* A boat named Covek Drvetu was said to have brought in plants that wrecked a farm. [[Deral Gedikja]] confirmed at least four foreign species. - Premek watched five men unload three large crates with air holes, and may have been seen. - The Governor's "
+  },
+  {
+    "id": "990001:Session-8-Well-That-Escalated-Quickly",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Session-8-Well-That-Escalated-Quickly",
+    "title": "Session 8 - Well That Escalated Quickly",
+    "category": "event",
+    "summary": "The House sets a trap for its own swordmaster.",
+    "tags": [
+      "event",
+      "session"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Tindaris Mellia",
+      "Lady Elise Spinette",
+      "House Cassander",
+      "Marshal Tadeas Bakalar",
+      "Lubravko",
+      "Arcos City"
+    ],
+    "playerLinks": [
+      "Tindaris Mellia",
+      "Lady Elise Spinette",
+      "House Cassander",
+      "Marshal Tadeas Bakalar",
+      "Lubravko",
+      "Arcos City"
+    ],
+    "backlinks": [
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Session 8 - Well That Escalated Quickly *Played 2025-08-27* A week of watching [[Tindaris Mellia]] ended with the tail seeing him change faces. [[Lady Elise Spinette]] confirmed that he was a face dancer who had carried messages for [[House Cassander]]. The council staged a training day with 20 gu"
+  },
+  {
+    "id": "990001:Spiderbears",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Spiderbears",
+    "title": "Spiderbears",
+    "category": "species",
+    "summary": "Prized and dangerous beasts of the forest.",
+    "tags": [
+      "species",
+      "creature"
+    ],
+    "aliases": [
+      "Spiderbear"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Great Woods Festival",
+      "Zaldja Borag",
+      "The Spiderbear Ranch"
+    ],
+    "playerLinks": [
+      "Great Woods Festival",
+      "Zaldja Borag",
+      "The Spiderbear Ranch"
+    ],
+    "backlinks": [
+      "Arconom-II",
+      "Invasive-Species",
+      "Open-Threads",
+      "Sujat-Alexei-Volkov"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Spiderbears Spiderbears are hunted for sport, food and chitin, and at least one was tamed to haul smugglers' freight. After one broke into the [[Great Woods Festival]], the council set out to control the trade. - Hunting now needs a licence, and [[Zaldja Borag|Zaldja]]'s wardens patrol for poacher"
+  },
+  {
+    "id": "990001:Sujat-Alexei-Volkov",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Sujat-Alexei-Volkov",
+    "title": "Sujat Alexei Volkov",
+    "category": "character",
+    "summary": "Economic advisor who would rather tax smuggling than chase it.",
+    "tags": [
+      "character",
+      "player-character",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Alexei"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Vezir Liam Dubravko",
+      "Ranzol Wall",
+      "Zadek Family",
+      "Spiderbears"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Vezir Liam Dubravko",
+      "Ranzol Wall",
+      "Zadek Family",
+      "Spiderbears"
+    ],
+    "backlinks": [
+      "Campaign",
+      "House-Pakata",
+      "Session-17-Ranzol-Burns",
+      "The-Spiderbear-Ranch",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Sujat Alexei Volkov *Advisor to [[House Pakata]]. Sujat is the title for an advisor.* Alexei came to the House through Premek's father. Thin, with clean-cut brown hair, he is glad to talk to anyone professionally and lets very few people closer than that. ## In the Campaign - Worked with [[Vezir L"
+  },
+  {
+    "id": "990001:The-Confederacy",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "The-Confederacy",
+    "title": "The Confederacy",
+    "category": "organization",
+    "summary": "Alliance of the moon's families, signed into being at Preska Jaro.",
+    "tags": [
+      "organization",
+      "alliance"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Preska Jaro",
+      "Arconom II",
+      "Boljek Family",
+      "Zadek Family",
+      "House Dreva",
+      "Vanja Zidari"
+    ],
+    "playerLinks": [
+      "Preska Jaro",
+      "Arconom II",
+      "Boljek Family",
+      "Zadek Family",
+      "House Dreva",
+      "Vanja Zidari"
+    ],
+    "backlinks": [
+      "Boljek-Family",
+      "Campaign",
+      "Otokar-Dreva",
+      "Preska-Jaro",
+      "Timeline",
+      "Ulenia-Zadek",
+      "Vanja-Zidari"
+    ],
+    "keyLinks": [],
+    "excerpt": "# The Confederacy Most of the moon's families have signed the Confederacy's articles. Its guild hall stands in [[Preska Jaro]], hung with tapestries of the history of [[Arconom II]]. - The [[Boljek Family]] signed a treaty to stop smuggling and return to farming. - The [[Zadek Family]] declined, and"
+  },
+  {
+    "id": "990001:The-Institute",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "The-Institute",
+    "title": "The Institute",
+    "category": "location",
+    "summary": "House Pakata's research institute and the home of its science.",
+    "tags": [
+      "location",
+      "ranzol"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Invasive Species"
+    ],
+    "playerLinks": [
+      "Invasive Species"
+    ],
+    "backlinks": [
+      "Ranzol",
+      "Session-1-The-Governor-Is-Clearly-Dirty"
+    ],
+    "keyLinks": [],
+    "excerpt": "# The Institute House Pakata set up its research institute in the first planetary turn. It has studied the [[Invasive Species]], taken in captured bears, and is moving into medicines. New recruits come through the university. The new park beside it is the planned venue for CAFE."
+  },
+  {
+    "id": "990001:The-Lodge",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "The-Lodge",
+    "title": "The Lodge",
+    "category": "location",
+    "summary": "Old hunting lodge, now government offices and a museum.",
+    "tags": [
+      "location",
+      "ranzol"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Ranzol"
+    ],
+    "playerLinks": [
+      "Ranzol"
+    ],
+    "backlinks": [
+      "Ranzol",
+      "Session-17-Ranzol-Burns"
+    ],
+    "keyLinks": [],
+    "excerpt": "# The Lodge The House spent one Wealth turning [[Ranzol]]'s hunting lodge into government offices and a local museum before the festival. The City Affairs Department works here. After the fire it housed people who had lost their homes."
+  },
+  {
+    "id": "990001:The-Movement",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "The-Movement",
+    "title": "The Movement",
+    "category": "organization",
+    "summary": "Loose network of locals angry at the Governor and House Dreva.",
+    "tags": [
+      "organization",
+      "politics"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Ranzol",
+      "House Dreva",
+      "Gaius III"
+    ],
+    "playerLinks": [
+      "Ranzol",
+      "House Dreva",
+      "Gaius III"
+    ],
+    "backlinks": [
+      "Campaign",
+      "Session-2-Removing-the-Governor"
+    ],
+    "keyLinks": [],
+    "excerpt": "# The Movement In the Governor's last weeks, people in [[Ranzol]]'s bars talked about the Movement and wanted to give [[House Dreva]] a piece of their minds. A book on it, a treatise on socialism by Liliana, turned up among the banned books. [[Gaius III]] names her as a contact, and says she is also"
+  },
+  {
+    "id": "990001:The-Roveri",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "The-Roveri",
+    "title": "The Roveri",
+    "category": "organization",
+    "summary": "Offworld smugglers who move the things that need to stay secret.",
+    "tags": [
+      "organization",
+      "smuggler"
+    ],
+    "aliases": [
+      "Roveri"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Boljek Family",
+      "Zadek Family"
+    ],
+    "playerLinks": [
+      "Boljek Family",
+      "Zadek Family"
+    ],
+    "backlinks": [
+      "Campaign",
+      "Open-Threads",
+      "Session-19-We-Will-Do-It-Ourselves",
+      "Zaldja-Borag"
+    ],
+    "keyLinks": [],
+    "excerpt": "# The Roveri When animals began vanishing, neither the [[Boljek Family]] nor the [[Zadek Family]] was to blame. It was the Roveri, offworld smugglers tied to House Dasidero Pradesh who hire anyone wanting money. Two game wardens were sent to get inside."
+  },
+  {
+    "id": "990001:The-Spiderbear-Ranch",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "The-Spiderbear-Ranch",
+    "title": "The Spiderbear Ranch",
+    "category": "location",
+    "summary": "Ranch that makes spiderbears worth more alive than dead.",
+    "tags": [
+      "location",
+      "ranzol"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Sujat Alexei Volkov",
+      "Zaldja Borag",
+      "Ranzol"
+    ],
+    "playerLinks": [
+      "Sujat Alexei Volkov",
+      "Zaldja Borag",
+      "Ranzol"
+    ],
+    "backlinks": [
+      "House-Pakata",
+      "Ranzol",
+      "Spiderbears"
+    ],
+    "keyLinks": [],
+    "excerpt": "# The Spiderbear Ranch [[Sujat Alexei Volkov|Alexei]] and [[Zaldja Borag|Zaldja]] built the ranch to take pressure off hunting and supply the House's pharmaceutical work. Safari visits are kept apart from production. The wild population near [[Ranzol]] has dropped a little as a result, which someone"
+  },
+  {
+    "id": "990001:The-Untitled-Book",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "The-Untitled-Book",
+    "title": "The Untitled Book",
+    "category": "item",
+    "summary": "Leather-bound prophecies that have been right so far.",
+    "tags": [
+      "item",
+      "mystery"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Dreva",
+      "Bregasna Vata"
+    ],
+    "playerLinks": [
+      "House Dreva",
+      "Bregasna Vata"
+    ],
+    "backlinks": [
+      "Open-Threads",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# The Untitled Book Among the banned books taken from the Governor's caravan was an untitled volume of myths or prophecies. It runs from the beginning of [[House Dreva]] far into the future, and many of its dates are correct. It is not Bene Gesserit work, which nobody can explain. Another of the boo"
+  },
+  {
+    "id": "990001:The-Verge",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "The-Verge",
+    "title": "The Verge",
+    "category": "location",
+    "summary": "Twilight band between the light and dark sides of the moon.",
+    "tags": [
+      "location",
+      "region"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "The Verge Warehouse",
+      "House Dreva",
+      "Mugaret",
+      "Gaius III"
+    ],
+    "playerLinks": [
+      "The Verge Warehouse",
+      "House Dreva",
+      "Mugaret",
+      "Gaius III"
+    ],
+    "backlinks": [
+      "Arconom-II",
+      "Batu",
+      "Campaign",
+      "Lady-Sindol-Dreva-Pakata",
+      "Mugaret",
+      "Session-3-They-Took-Our-Loot"
+    ],
+    "keyLinks": [],
+    "excerpt": "# The Verge Caravans, some hauled by a tame spiderbear, crossed the Verge from the dark side. A few small communities live along it. - [[The Verge Warehouse]], the smugglers' depot - A sentry post shared with [[House Dreva]] - Caves that [[Mugaret]] thinks would grow good mushrooms - The home of [[G"
+  },
+  {
+    "id": "990001:The-Verge-Warehouse",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "The-Verge-Warehouse",
+    "title": "The Verge Warehouse",
+    "category": "location",
+    "summary": "Smugglers' depot fought over twice and now a House factory.",
+    "tags": [
+      "location",
+      "verge"
+    ],
+    "aliases": [
+      "Verge Facility"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Edoab Jak",
+      "Marshal Tadeas Bakalar",
+      "Session 25 - The Warehouse"
+    ],
+    "playerLinks": [
+      "Edoab Jak",
+      "Marshal Tadeas Bakalar",
+      "Session 25 - The Warehouse"
+    ],
+    "backlinks": [
+      "Edoab-Jak",
+      "House-Pakata",
+      "Marshal-Tadeas-Bakalar",
+      "Mira-Sveta",
+      "Session-25-The-Warehouse",
+      "The-Verge",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# The Verge Warehouse The House first saw this place on shigawire. It was well armed and supplied from [[Edoab Jak]]. - **Session 12:** two groups, probably rival smugglers, were fighting over the ruins when [[Marshal Tadeas Bakalar|Tadeas]] landed between them. - **Session 25:** Tadeas took it in a"
+  },
+  {
+    "id": "990001:Timeline",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Timeline",
+    "title": "Timeline",
+    "category": "lore",
+    "summary": "Every session of the House Pakata campaign, in the order it was played.",
+    "tags": [
+      "lore",
+      "timeline"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Session 1 - The Governor Is Clearly Dirty",
+      "Session 2 - Removing the Governor",
+      "Session 3 - They Took Our Loot",
+      "Session 4 - Invasive Plants",
+      "Marshal Tadeas Bakalar",
+      "Lady Sindol Dreva-Pakata",
+      "The Untitled Book",
+      "House Kendrick",
+      "Ramillies",
+      "Regald Farm",
+      "Tindaris Mellia",
+      "Session 8 - Well That Escalated Quickly",
+      "Vitezrok Sochi Petrakova",
+      "Sujat Alexei Volkov",
+      "Session 10 - The Festival",
+      "House Dreva",
+      "Ranzol Wall",
+      "House Pakata",
+      "The Verge Warehouse",
+      "Session 13 - The Vezir's Confession",
+      "Vezir Liam Dubravko",
+      "Vezir Premek Pradish",
+      "Velka Bo Gmor",
+      "Zaldja Borag",
+      "Mira Sveta",
+      "Ser Jozef Sulezc",
+      "Desil Edabam",
+      "Session 17 - Ranzol Burns",
+      "Lady Phylinia Edabam",
+      "Zadek Family",
+      "Session 19 - We Will Do It Ourselves",
+      "The Confederacy",
+      "Preska Jaro",
+      "Sacha Destro",
+      "Tsu'chaki",
+      "Ildlja Sadiomar",
+      "Session 22 - Space",
+      "Miara Pradish",
+      "Arconom I",
+      "Vasko Fedogan",
+      "Session 25 - The Warehouse",
+      "Lord Brezard",
+      "Church of New Growth",
+      "Session 28 - The Bojalari Gala"
+    ],
+    "playerLinks": [
+      "Session 1 - The Governor Is Clearly Dirty",
+      "Session 2 - Removing the Governor",
+      "Session 3 - They Took Our Loot",
+      "Session 4 - Invasive Plants",
+      "Marshal Tadeas Bakalar",
+      "Lady Sindol Dreva-Pakata",
+      "The Untitled Book",
+      "House Kendrick",
+      "Ramillies",
+      "Regald Farm",
+      "Tindaris Mellia",
+      "Session 8 - Well That Escalated Quickly",
+      "Vitezrok Sochi Petrakova",
+      "Sujat Alexei Volkov",
+      "Session 10 - The Festival",
+      "House Dreva",
+      "Ranzol Wall",
+      "House Pakata",
+      "The Verge Warehouse",
+      "Session 13 - The Vezir's Confession",
+      "Vezir Liam Dubravko",
+      "Vezir Premek Pradish",
+      "Velka Bo Gmor",
+      "Zaldja Borag",
+      "Mira Sveta",
+      "Ser Jozef Sulezc",
+      "Desil Edabam",
+      "Session 17 - Ranzol Burns",
+      "Lady Phylinia Edabam",
+      "Zadek Family",
+      "Session 19 - We Will Do It Ourselves",
+      "The Confederacy",
+      "Preska Jaro",
+      "Sacha Destro",
+      "Tsu'chaki",
+      "Ildlja Sadiomar",
+      "Session 22 - Space",
+      "Miara Pradish",
+      "Arconom I",
+      "Vasko Fedogan",
+      "Session 25 - The Warehouse",
+      "Lord Brezard",
+      "Church of New Growth",
+      "Session 28 - The Bojalari Gala"
+    ],
+    "backlinks": [
+      "Campaign"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Timeline Dates are when each session was played. Sessions with their own page are linked. ## The New House - **2025-05-07** - [[Session 1 - The Governor Is Clearly Dirty]] - **2025-05-21** - [[Session 2 - Removing the Governor]] - **2025-06-04** - [[Session 3 - They Took Our Loot]] - **2025-06-11,"
+  },
+  {
+    "id": "990001:Tindaris-Mellia",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Tindaris-Mellia",
+    "title": "Tindaris Mellia",
+    "category": "npc",
+    "summary": "First swordmaster of House Pakata, and a face dancer.",
+    "tags": [
+      "npc",
+      "antagonist"
+    ],
+    "aliases": [
+      "Tindaris",
+      "Eskar Losva"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Arcos City",
+      "Ramillies",
+      "Lady Elise Spinette",
+      "Bregasna Vata",
+      "House Cassander",
+      "Governor Moritz",
+      "Lubravko"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Arcos City",
+      "Ramillies",
+      "Lady Elise Spinette",
+      "Bregasna Vata",
+      "House Cassander",
+      "Governor Moritz",
+      "Lubravko"
+    ],
+    "backlinks": [
+      "Bregasna-Vata",
+      "Findoli-Kendrick",
+      "Governor-Moritz",
+      "House-Cassander",
+      "House-Pakata",
+      "Lady-Elise-Spinette",
+      "Lubravko",
+      "Marshal-Tadeas-Bakalar",
+      "Open-Threads",
+      "Session-8-Well-That-Escalated-Quickly",
+      "Timeline",
+      "Velka-Bo-Gmor",
+      "Vezir-Premek-Pradish",
+      "Vitezrok-Sochi-Petrakova"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Tindaris Mellia *First swordmaster of [[House Pakata]]. Died in transit to [[Arcos City]].* Tindaris was one of five people who had been with the House since it was Destro. He was trusted enough to escort [[Ramillies]] and train the guard. ## The Truth A tail on his daily rounds caught him swappin"
+  },
+  {
+    "id": "990001:Tsuchaki",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Tsuchaki",
+    "title": "Tsu'chaki",
+    "category": "npc",
+    "summary": "First head of House Pakata, who stepped aside for her elder sibling.",
+    "tags": [
+      "npc",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Gospodar Tsu'chaki",
+      "Tsujaki"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "House Destro",
+      "House Kendrick",
+      "House Dreva",
+      "Sacha Destro",
+      "Sacha Destro",
+      "Ostaline Destro"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "House Destro",
+      "House Kendrick",
+      "House Dreva",
+      "Sacha Destro",
+      "Sacha Destro",
+      "Ostaline Destro"
+    ],
+    "backlinks": [
+      "Campaign",
+      "House-Destro",
+      "House-Kendrick",
+      "House-Pakata",
+      "Ostaline-Destro",
+      "Session-4-Invasive-Plants",
+      "Timeline",
+      "Vitezrok-Sochi-Petrakova"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Tsu'chaki *First Gospodar of [[House Pakata]], now senior advisor and heir. Born into [[House Destro]].* Tsu'chaki led the House from its founding through the fire. She kept to protocol, and would not meet [[House Kendrick]] without telling [[House Dreva]] first. House Dreva considered marrying he"
+  },
+  {
+    "id": "990001:Ulenia-Zadek",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Ulenia-Zadek",
+    "title": "Ulenia Zadek",
+    "category": "npc",
+    "summary": "Head of the Zadek family, once Dreva's hauliers and then its smugglers.",
+    "tags": [
+      "npc",
+      "smuggler"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Zadek Family",
+      "Lady Sindol Dreva-Pakata",
+      "Ser Jozef Sulezc",
+      "The Confederacy",
+      "House Dreva"
+    ],
+    "playerLinks": [
+      "Zadek Family",
+      "Lady Sindol Dreva-Pakata",
+      "Ser Jozef Sulezc",
+      "The Confederacy",
+      "House Dreva"
+    ],
+    "backlinks": [
+      "Lady-Sindol-Dreva-Pakata",
+      "Ser-Jozef-Sulezc",
+      "Session-19-We-Will-Do-It-Ourselves",
+      "Zadek-Family"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Ulenia Zadek *Head of the [[Zadek Family]]* A tall, formidable woman who met [[Lady Sindol Dreva-Pakata|Sindol]] and [[Ser Jozef Sulezc|Jozef]] in the harbour town where the mountains reach the sea. She refused to join [[The Confederacy]] but agreed to serve [[House Dreva]] directly, stop the smug"
+  },
+  {
+    "id": "990001:Ulia-Macek",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Ulia-Macek",
+    "title": "Ulia Macek",
+    "category": "npc",
+    "summary": "Spymaster of House Pakata, promoted from Sindol's own network.",
+    "tags": [
+      "npc",
+      "house-pakata"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Lady Sindol Dreva-Pakata",
+      "Lady Elise Spinette"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Lady Sindol Dreva-Pakata",
+      "Lady Elise Spinette"
+    ],
+    "backlinks": [
+      "House-Pakata",
+      "Lady-Elise-Spinette",
+      "Lady-Sindol-Dreva-Pakata",
+      "Session-13-The-Vezirs-Confession"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Ulia Macek *Spymaster of [[House Pakata]]* Ulia began as [[Lady Sindol Dreva-Pakata|Sindol]]'s own spymaster. [[Lady Elise Spinette]] vetted the appointment to the House post, and Ulia's first job was helping to search the entire estate."
+  },
+  {
+    "id": "990001:Vanja-Zidari",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Vanja-Zidari",
+    "title": "Vanja Zidari",
+    "category": "character",
+    "summary": "Spacing Guild pilot, Confederacy liaison and the House's way off the moon.",
+    "tags": [
+      "character",
+      "player-character",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Vanya",
+      "Vanja"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "The Confederacy",
+      "Ranzol",
+      "Lady Sindol Dreva-Pakata",
+      "Ser Jozef Sulezc",
+      "Arconom I"
+    ],
+    "playerLinks": [
+      "The Confederacy",
+      "Ranzol",
+      "Lady Sindol Dreva-Pakata",
+      "Ser Jozef Sulezc",
+      "Arconom I"
+    ],
+    "backlinks": [
+      "Arconom-I",
+      "Ramillies",
+      "Session-22-Space",
+      "The-Confederacy"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Vanja Zidari *Of the Spacing Guild, and liaison for [[The Confederacy]]* Vanja first appears at Dezor Pradish's welcome party with Kevial Edabam, who was supposed to be dead. House Dreva's customs fleet later hired Vanja's ship for reconnaissance. ## In the Campaign - Attended the signing at the C"
+  },
+  {
+    "id": "990001:Vasko-Fedogan",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Vasko-Fedogan",
+    "title": "Vasko Fedogan",
+    "category": "npc",
+    "summary": "Commander of the paramilitary troops House Dreva sent to Ranzol.",
+    "tags": [
+      "npc",
+      "house-dreva"
+    ],
+    "aliases": [
+      "Wasko Fedojuan"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Dreva",
+      "Ranzol",
+      "Marshal Tadeas Bakalar",
+      "Session 25 - The Warehouse"
+    ],
+    "playerLinks": [
+      "House Dreva",
+      "Ranzol",
+      "Marshal Tadeas Bakalar",
+      "Session 25 - The Warehouse"
+    ],
+    "backlinks": [
+      "Baron-Kylen-II",
+      "Otokar-Dreva",
+      "Ramillies",
+      "Session-25-The-Warehouse",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Vasko Fedogan *Commander of the Fedogan troops* The Fedogan family came from Arrakis long ago and once served as [[House Dreva]]'s personal guards. Vasko's troops were sent to [[Ranzol]] with little warning, and Dreva's ambassador Alban apologised for how it was done. [[Marshal Tadeas Bakalar|Tade"
+  },
+  {
+    "id": "990001:Velka-Bo-Gmor",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Velka-Bo-Gmor",
+    "title": "Velka Bo Gmor",
+    "category": "religion",
+    "summary": "Old cult of the dark side of the moon, later purged and replaced.",
+    "tags": [
+      "religion",
+      "cult",
+      "antagonist"
+    ],
+    "aliases": [
+      "Velka bo' gMor"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Lubravko",
+      "Tindaris Mellia",
+      "Istina Cuvi",
+      "Church of New Growth"
+    ],
+    "playerLinks": [
+      "Lubravko",
+      "Tindaris Mellia",
+      "Istina Cuvi",
+      "Church of New Growth"
+    ],
+    "backlinks": [
+      "Batu",
+      "Campaign",
+      "Church-of-New-Growth",
+      "Gaius-III",
+      "Istina-Cuvi",
+      "Lady-Elise-Spinette",
+      "Open-Threads",
+      "Podira-Galic",
+      "Timeline",
+      "Vezir-Liam-Dubravko"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Velka Bo Gmor *\"The great movement\", followers of the dark sea* The cult reveres the dark side of the moon. A prisoner put it at under 1,000 members with 20 in the hierarchy, led by an honored father and an honored mother. The father is named Postavi Otsa. \"Kubai\" and \"Brag\" are titles. Its saying"
+  },
+  {
+    "id": "990001:Vezir-Liam-Dubravko",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Vezir-Liam-Dubravko",
+    "title": "Vezir Liam Dubravko",
+    "category": "character",
+    "summary": "The first Vezir, who confessed to joining a cult and burning the Regald farm.",
+    "tags": [
+      "character",
+      "player-character",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Dubravko",
+      "Liam"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Governor Moritz",
+      "Preska Jaro",
+      "Lady Sindol Dreva-Pakata",
+      "Velka Bo Gmor",
+      "Istina Cuvi",
+      "Lady Elise Spinette",
+      "Regald Farm",
+      "Vezir Premek Pradish"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Governor Moritz",
+      "Preska Jaro",
+      "Lady Sindol Dreva-Pakata",
+      "Velka Bo Gmor",
+      "Istina Cuvi",
+      "Lady Elise Spinette",
+      "Regald Farm",
+      "Vezir Premek Pradish"
+    ],
+    "backlinks": [
+      "Bregasna-Vata",
+      "House-Pakata",
+      "Lady-Elise-Spinette",
+      "Mugaret",
+      "Open-Threads",
+      "Regald-Farm",
+      "Session-1-The-Governor-Is-Clearly-Dirty",
+      "Session-13-The-Vezirs-Confession",
+      "Sujat-Alexei-Volkov",
+      "Timeline",
+      "Vezir-Premek-Pradish"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Vezir Liam Dubravko *First Vezir of [[House Pakata]]. Dead by Session 14.* Dubravko brought the evidence that sank [[Governor Moritz]], calmed the crowd at the festival, and pushed for guilds and a wall. He was also hiding something. ## In the Campaign - Looked into unsanctioned religion in [[Pres"
+  },
+  {
+    "id": "990001:Vezir-Premek-Pradish",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Vezir-Premek-Pradish",
+    "title": "Vezir Premek Pradish",
+    "category": "character",
+    "summary": "Seneschal who caught the Governor's false ledgers, now Vezir of House Pakata.",
+    "tags": [
+      "character",
+      "player-character",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Premek",
+      "Seneschal Premek Pradish"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Vezir Liam Dubravko",
+      "House Dreva",
+      "Aldrich House",
+      "Tindaris Mellia",
+      "Ramillies",
+      "Lady Elise Spinette",
+      "House Bojalari",
+      "Ser Jozef Sulezc",
+      "Arconom I"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Vezir Liam Dubravko",
+      "House Dreva",
+      "Aldrich House",
+      "Tindaris Mellia",
+      "Ramillies",
+      "Lady Elise Spinette",
+      "House Bojalari",
+      "Ser Jozef Sulezc",
+      "Arconom I"
+    ],
+    "backlinks": [
+      "Campaign",
+      "House-Pakata",
+      "Marshal-Tadeas-Bakalar",
+      "Miara-Pradish",
+      "Olen-Bojalari",
+      "Session-1-The-Governor-Is-Clearly-Dirty",
+      "Timeline",
+      "Vezir-Liam-Dubravko"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Vezir Premek Pradish *Seneschal, then Vezir of [[House Pakata]]* Premek found the discrepancies in the Governor's books in the House's first week. He became Vezir after [[Vezir Liam Dubravko]]'s death and now writes most of the House's letters to [[House Dreva]]. ## In the Campaign - Spotted that "
+  },
+  {
+    "id": "990001:Vitezrok-Sochi-Petrakova",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Vitezrok-Sochi-Petrakova",
+    "title": "Vitezrok Sochi Petrakova",
+    "category": "character",
+    "summary": "Swordmaster sent by House Dreva, best known for fighting a spiderbear through several buildings.",
+    "tags": [
+      "character",
+      "player-character",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Sochi"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Ramillies",
+      "Tindaris Mellia",
+      "Great Woods Festival",
+      "Marshal Tadeas Bakalar",
+      "Tsu'chaki"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Ramillies",
+      "Tindaris Mellia",
+      "Great Woods Festival",
+      "Marshal Tadeas Bakalar",
+      "Tsu'chaki"
+    ],
+    "backlinks": [
+      "Campaign",
+      "House-Pakata",
+      "Mira-Sveta",
+      "Ramillies",
+      "Session-10-The-Festival",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Vitezrok Sochi Petrakova *Swordmaster of [[House Pakata]]. Vitezrok is the title.* Sochi is a former ranger from [[Ramillies]]' unit, sent to replace [[Tindaris Mellia]]. She is six foot two and scarred, with weathered skin, chestnut hair and faint blue in her eyes. People find her intimidating, a"
+  },
+  {
+    "id": "990001:Zadek-Family",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Zadek-Family",
+    "title": "Zadek Family",
+    "category": "organization",
+    "summary": "Dreva's old hauliers, pushed into smuggling by the spaceport.",
+    "tags": [
+      "organization",
+      "smuggler",
+      "family"
+    ],
+    "aliases": [
+      "Zadek",
+      "Zidek"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Marshal Tadeas Bakalar",
+      "Ulenia Zadek"
+    ],
+    "playerLinks": [
+      "Marshal Tadeas Bakalar",
+      "Ulenia Zadek"
+    ],
+    "backlinks": [
+      "Campaign",
+      "Roget",
+      "Sujat-Alexei-Volkov",
+      "The-Confederacy",
+      "The-Roveri",
+      "Timeline",
+      "Ulenia-Zadek"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Zadek Family The Zadeks moved the moon's freight until the spaceport put them out of work. They turned to smuggling, with a camp of 150 to 175 people deep in the forest, run like a barracks. [[Marshal Tadeas Bakalar|Tadeas]] wanted to destroy it. The House sent a messenger first, and [[Ulenia Zade"
+  },
+  {
+    "id": "990001:Zaldja-Borag",
+    "campaignId": 990001,
+    "campaignName": "House Pakata",
+    "slug": "Zaldja-Borag",
+    "title": "Zaldja Borag",
+    "category": "character",
+    "summary": "Game Warden who runs the anti-poaching patrols and the spiderbear ranch.",
+    "tags": [
+      "character",
+      "player-character",
+      "house-pakata"
+    ],
+    "aliases": [
+      "Zaldja"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "House Pakata",
+      "Roget",
+      "Invasive Species",
+      "Boljek Family",
+      "The Roveri",
+      "Ildlja Sadiomar"
+    ],
+    "playerLinks": [
+      "House Pakata",
+      "Roget",
+      "Invasive Species",
+      "Boljek Family",
+      "The Roveri",
+      "Ildlja Sadiomar"
+    ],
+    "backlinks": [
+      "Boljek-Family",
+      "Campaign",
+      "House-Pakata",
+      "Ildlja-Sadiomar",
+      "Octiti-Trulez",
+      "Session-19-We-Will-Do-It-Ourselves",
+      "Spiderbears",
+      "The-Spiderbear-Ranch",
+      "Timeline"
+    ],
+    "keyLinks": [],
+    "excerpt": "# Zaldja Borag *Advisor and Game Warden of [[House Pakata]]* Zaldja was hired in Session 13 after the council checked who else the candidate might be working for. The only answer was [[Roget]]. ## In the Campaign - Reviewed reports on the [[Invasive Species]] and had the strange bears captured for s"
+  }
+]
